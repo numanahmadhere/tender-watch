@@ -1,5 +1,5 @@
 {
- "run_at": "2026-11-28T16:50+05:00",
+ "run_at": "2026-11-29T16:59+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -7,34 +7,34 @@
    "fetched": 300,
    "relevant": 3,
    "sample_titles": [
+    "Hiring of Media Communications Firm",
     "Procurement of electronic appliances for PCU, PIU and 03 field offices",
     "Procurement of Communication & IEC material including Printing & publication",
-    "Procurement of electronic appliances for PCU, PIU and 03 field offices",
     "Procurement of electronic appliances for PCU, PIU and 03 field offices"
    ]
   },
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2005,
+   "fetched": 1959,
    "relevant": 8,
    "sample_titles": [
-    "SSGC/SC/NR/EPADS/14581Hiring of Third Party Contractor for Providing Physiotherapy Services for Sukk",
-    "SSGC/SC/NR/EPADS/14580Hiring of Third Party Contractor for Providing Physiotherapy Services for Rawa",
-    "SSGC/SC/NR/EPADS/14586Hiring of Third Party Contractor for Providing Physiotherapy Services for Qasi",
-    "SSGC/SC/NR/EPADS/14582Hiring of Third Party Contractor for Providing Physiotherapy Services for Lark"
+    "Purchase of stationery and Misc. items for NIPA Islamabad",
+    "Auction of Collection Rights of Digital Streamers",
+    "Auction of CB Commercial Building at Jinnah Bagh, Nowshera Cantt",
+    "Advertisement for Auction of Tenancy Rights of Fun Land at Bagh e Jinnah"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 108,
+   "fetched": 118,
    "relevant": 1,
    "sample_titles": [
     "Hiring of Transaction Advisor for Development of Islamabad Technopolis Project in PPP Mode",
+    "Procurement of Tax Consultancy Services for the State Bank of Pakistan",
     "Revamping / Renovation of Aiwan-e-Nawdrat-e-Quaid-i-Azam (Quaid’s Museum) at Mazar-e-Qua...",
-    "Procurement of Consultancy Services for Security and Risk Assessment, Security Protocols a...",
-    "Procurement of Tax Consultancy Services for the State Bank of Pakistan"
+    "Procurement of Consultancy Services for Security and Risk Assessment, Security Protocols a..."
    ]
   },
   "epads_kp": {
@@ -162,9 +162,9 @@
    "fetched": 3,
    "relevant": 0,
    "sample_titles": [
-    "S&P revises Hungary outlook to stable as fiscal risks ease",
-    "Female education: Call for evidence-based reforms, greater investment",
-    "KMC City Council approves 34 resolutions"
+    "Govt asked to allow private wheat imports",
+    "FBR sets quota for solvent supplies",
+    "MQM cancels Karachi rally"
    ]
   },
   "moitt": {
