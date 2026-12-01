@@ -1,5 +1,5 @@
 {
- "run_at": "2026-11-30T18:45+05:00",
+ "run_at": "2026-12-02T02:12+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -7,34 +7,34 @@
    "fetched": 300,
    "relevant": 3,
    "sample_titles": [
+    "Procurement of CyberVault, Anti-DDOS Solution, Local SLA of DAS & Components and Miscellaneous DC Pa",
     "06 No. Supply of reMarkable Paper Tablets.",
     "Hiring of Media Communications Firm",
-    "Renovation of PCMU Office Building",
-    "Procurement of electronic appliances for PCU, PIU and 03 field offices"
+    "Renovation of PCMU Office Building"
    ]
   },
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 1995,
+   "fetched": 2030,
    "relevant": 10,
    "sample_titles": [
-    "Steel Grit",
-    "Directorate of Procurement (Air)",
-    "Avn, Engrs, GS&C, Disposable items & Lab kit & implant",
-    "PROC OF PIPE BENDING DIES FOR A/C GROUP"
+    "Advertisement for Sale / Auction of Car",
+    "ICB-15 Procurement of 145 KV Circuit Breaker With SSS along with allied accessories under cost depos",
+    "Almt of Spec ATG, Fixed ATG, MEG and Def. Work FY 2026-2027",
+    "INVITATION TO e-BIDS"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 100,
+   "fetched": 105,
    "relevant": 1,
    "sample_titles": [
-    "HIRING THE FIRM (AS THIRD PARTY) TO PROVIDE TECHNICAL/ MINISTERIAL STAFF AND SERVICES ON C...",
     "Hiring of Firm for External Audit – Fire Fighting Capability, NUST H-12 Campus, Islamaba...",
     "APPOINTMENT OF TAX ADVISOR FOR FY 2026-27 & 2027-28",
-    "REQUEST FOR PROPOSAL (RFP) FOR CONSULTANCY SERVICES FOR ESTABLISHMENT, OPERATION AND MANA..."
+    "REQUEST FOR PROPOSAL (RFP) FOR CONSULTANCY SERVICES FOR ESTABLISHMENT, OPERATION AND MANA...",
+    "EXPRESSION OF INTEREST (EOI) FOR ENGAGEMENT OF ISO27001, ISO27701, ISO42001 AND ISO22301 C..."
    ]
   },
   "epads_kp": {
@@ -50,10 +50,10 @@
    "fetched": 499,
    "relevant": 1,
    "sample_titles": [
+    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 2X2 DUCT LINE WITH MANHOLES FROM ALI ",
     "Sui Northern Gas Pipelines Limited (SNGPL) Tea Material M/S. ORGANIZED SERVICES (PVT) LTD., ISLAMABA",
     "Cabinet Division Annual Tender for Procurement of Hardware and Machinery Equipment Oriel Enterprises",
-    "Cabinet Division Annual Tender for Procurement of Toners Oriel Enterprises, F & J Solutions Oriel En",
-    "Cabinet Division Annual Tender for Procurement of Stationery, Misc, Livery Items and Telephone Acces"
+    "Cabinet Division Annual Tender for Procurement of Toners Oriel Enterprises, F & J Solutions Oriel En"
    ]
   },
   "punjab_eproc": {
@@ -91,21 +91,21 @@
    "relevant": 0,
    "sample_titles": [
     "Establishment of Biomedical Engineering Workshop in GB",
-    "Preparation of Master Plan for Gilgit Division, including Review and Updation of the Existing Master",
-    "CONST. OF Special Branch Office /Residence at District Kharmong",
-    "SO Turbo Oil--S/O Transformer Cil"
+    "Supply of stationery items in respect of W&P Division Ghanche",
+    "\"Consultancy services for Narrative Development, Design the Spatial Layout, Museum set up work, Grap",
+    "Preparation of Master Plan for Gilgit Division, including Review and Updation of the Existing Master"
    ]
   },
   "ajk_ppra": {
    "status": "ok",
    "message": "",
-   "fetched": 41,
+   "fetched": 38,
    "relevant": 0,
    "sample_titles": [
+    "Repair of Vehicle",
     "Planting Material Ginger Seed (Rhizomes)",
     "Procurement of I.T Equipment",
-    "Establishment of Vice Chancellor's Secretariat, Construction of Computer Lab for 80 Students in Bloc",
-    "Hiring of Services for Operation & Maintenance Works of Mangla Dam Housing Authority (P-I)"
+    "Establishment of Vice Chancellor's Secretariat, Construction of Computer Lab for 80 Students in Bloc"
    ]
   },
   "ted": {
@@ -135,36 +135,35 @@
   "pitb": {
    "status": "ok",
    "message": "",
-   "fetched": 28,
+   "fetched": 29,
    "relevant": 0,
    "sample_titles": [
+    "PROCUREMENT OF VIDEO MANAGEMENT SYSTEM (VMS), STORAGE BACKUP AND POWER BACKUP SYSTEM FOR THE CENTRAL",
+    "DESIGN, DEVELOPMENT, SUPPLY, INSTALLATION, INTEGRATION AND COMMISSIONING OF INTERACTIVE AND IMMERSIV",
     "Corrigendum - PROVISIONING OF CONSULTANCY SERVICES FOR PAYMENT CARD INDUSTRY (“PCI”) AND DATA SECURI",
-    "PROCUREMENT OF IT HARDWARE/IT EQUIPMENT FOR PITB NDP UNDER FRAMEWORK CONTRACT (NDP – 10)",
-    "PROCUREMENT OF IT EQUIPMENT / IT HARDWARE FOR A PROJECT IMPLEMENTED BY PITB (EGOV-26)",
-    "PROVISIONING OF SECURITY GUARDS SERVICES FOR ARFA SOFTWARE TECHNOLOGY PARK (ASTP) BUILDING & PITB OF"
+    "PROCUREMENT OF IT HARDWARE/IT EQUIPMENT FOR PITB NDP UNDER FRAMEWORK CONTRACT (NDP – 10)"
    ]
   },
   "fbr": {
    "status": "ok",
    "message": "",
-   "fetched": 2178,
-   "relevant": 2,
+   "fetched": 2180,
+   "relevant": 1,
    "sample_titles": [
-    "Tender Notice 06/2026-27 for Supply of Dry Gell Batteries for Corporate Tax Office, Lahore",
-    "Tender Notice 05/2026-27 for Services Rendered for Corporate Tax Office Lahore",
+    "Invitation to Bid/Proposal from Eligible State-Owned Entity:Provision of End-to-End Unique Identific",
     "Standard Bidding Document",
-    "Bidding Document for Second Round (2026): Authorization of Additional Vendors for Installation and M"
+    "Minutes of the Pre-bid Meeting",
+    "Corrigendum No. 1"
    ]
   },
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 3,
+   "fetched": 2,
    "relevant": 0,
    "sample_titles": [
-    "The Startup That Could Make Quantum Computers Actually Work Just Hit Unicorn Status",
     "Govt asked to allow private wheat imports",
-    "Kuwait offers more December naphtha in FOB tender, document shows"
+    "Over 100 dead in sinking of migrant boat off Mauritania's coast, sources say"
    ]
   },
   "moitt": {
