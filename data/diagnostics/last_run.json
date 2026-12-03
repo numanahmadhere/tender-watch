@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-02T02:12+05:00",
+ "run_at": "2026-12-03T07:22+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -7,34 +7,34 @@
    "fetched": 300,
    "relevant": 3,
    "sample_titles": [
+    "Engagement of Energy Exemplar (EE) for Provision of Modeling Support and Services for Preparation of",
     "Procurement of CyberVault, Anti-DDOS Solution, Local SLA of DAS & Components and Miscellaneous DC Pa",
     "06 No. Supply of reMarkable Paper Tablets.",
-    "Hiring of Media Communications Firm",
-    "Renovation of PCMU Office Building"
+    "Hiring of Media Communications Firm"
    ]
   },
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2030,
-   "relevant": 10,
+   "fetched": 2111,
+   "relevant": 11,
    "sample_titles": [
-    "Advertisement for Sale / Auction of Car",
-    "ICB-15 Procurement of 145 KV Circuit Breaker With SSS along with allied accessories under cost depos",
-    "Almt of Spec ATG, Fixed ATG, MEG and Def. Work FY 2026-2027",
-    "INVITATION TO e-BIDS"
+    "T-103 Category-I (4-cal/cm2) uniform including winter jacket",
+    "T-104 Clip on Power Factor, kW, Volt & Ampere Meter",
+    "Procurement of Electromedical Equipments.",
+    "T-105 Rain Coat"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 105,
+   "fetched": 101,
    "relevant": 1,
    "sample_titles": [
-    "Hiring of Firm for External Audit – Fire Fighting Capability, NUST H-12 Campus, Islamaba...",
     "APPOINTMENT OF TAX ADVISOR FOR FY 2026-27 & 2027-28",
     "REQUEST FOR PROPOSAL (RFP) FOR CONSULTANCY SERVICES FOR ESTABLISHMENT, OPERATION AND MANA...",
-    "EXPRESSION OF INTEREST (EOI) FOR ENGAGEMENT OF ISO27001, ISO27701, ISO42001 AND ISO22301 C..."
+    "Engagement of a Consultancy Firm to Establish the Development Center for State Bank of Pak...",
+    "Request for proposal (RFP) for hiring of consultants for market-aligned revision of the Pa..."
    ]
   },
   "epads_kp": {
@@ -50,10 +50,10 @@
    "fetched": 499,
    "relevant": 1,
    "sample_titles": [
+    "Ministry of Defence Construction of Hostel Accomodation M/s. AAJ eEnterprise's & J.J. (Pvt), Ltd, Su",
+    "Ministry of Commerce Provision and Installation of Internet Bandwidth at NAFSA Secretariat, TF Compl",
     "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 2X2 DUCT LINE WITH MANHOLES FROM ALI ",
-    "Sui Northern Gas Pipelines Limited (SNGPL) Tea Material M/S. ORGANIZED SERVICES (PVT) LTD., ISLAMABA",
-    "Cabinet Division Annual Tender for Procurement of Hardware and Machinery Equipment Oriel Enterprises",
-    "Cabinet Division Annual Tender for Procurement of Toners Oriel Enterprises, F & J Solutions Oriel En"
+    "Sui Northern Gas Pipelines Limited (SNGPL) Tea Material M/S. ORGANIZED SERVICES (PVT) LTD., ISLAMABA"
    ]
   },
   "punjab_eproc": {
@@ -90,22 +90,22 @@
    "fetched": 60,
    "relevant": 0,
    "sample_titles": [
-    "Establishment of Biomedical Engineering Workshop in GB",
-    "Supply of stationery items in respect of W&P Division Ghanche",
-    "\"Consultancy services for Narrative Development, Design the Spatial Layout, Museum set up work, Grap",
-    "Preparation of Master Plan for Gilgit Division, including Review and Updation of the Existing Master"
+    "Normal Repair of Government Vehicks GZR-1I DMR- 90 DMR-900 DMR-800 DMR-880 GLT-2639 DMR- 870 DMR-236",
+    "Repair of 460 ft span suspension bridge over Hunza-Nagar River at Chalt pain",
+    "Consultancy services for feasibility study and detailed engineering design: (1) sewerage system at M",
+    "Imp/Widening of road from Changmar Bridge to Tota Imtiaz Lake.(Const. of Rigid/RCC pavement on Chamn"
    ]
   },
   "ajk_ppra": {
    "status": "ok",
    "message": "",
-   "fetched": 38,
+   "fetched": 41,
    "relevant": 0,
    "sample_titles": [
-    "Repair of Vehicle",
-    "Planting Material Ginger Seed (Rhizomes)",
-    "Procurement of I.T Equipment",
-    "Establishment of Vice Chancellor's Secretariat, Construction of Computer Lab for 80 Students in Bloc"
+    "Maintenance of Vehicle",
+    "Hiring of Services for Disposal of Solid Waste",
+    "Hiring of Testing Agency to Conduct Tests for Recruitment",
+    "Repair of Vehicle"
    ]
   },
   "ted": {
@@ -159,11 +159,12 @@
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 2,
-   "relevant": 0,
+   "fetched": 3,
+   "relevant": 1,
    "sample_titles": [
-    "Govt asked to allow private wheat imports",
-    "Over 100 dead in sinking of migrant boat off Mauritania's coast, sources say"
+    "FCC says constitution empowers it to call for any case record",
+    "LUMS secures grant from Gates Foundation to set up Global Edge AI Lab",
+    "Vehicle superdari does not confer ownership rights: LHC"
    ]
   },
   "moitt": {
@@ -176,7 +177,7 @@
   "navttc": {
    "status": "ok",
    "message": "",
-   "fetched": 96,
+   "fetched": 97,
    "relevant": 3,
    "sample_titles": [
     "About Vision, mission & mandate",
