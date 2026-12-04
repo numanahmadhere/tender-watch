@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-03T07:22+05:00",
+ "run_at": "2026-12-04T09:21+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -7,34 +7,34 @@
    "fetched": 300,
    "relevant": 3,
    "sample_titles": [
-    "Engagement of Energy Exemplar (EE) for Provision of Modeling Support and Services for Preparation of",
-    "Procurement of CyberVault, Anti-DDOS Solution, Local SLA of DAS & Components and Miscellaneous DC Pa",
-    "06 No. Supply of reMarkable Paper Tablets.",
-    "Hiring of Media Communications Firm"
+    "Package-13: Construction of District Complex Parachinar, District Kurram",
+    "Package-14: Construction of Tehsil Complex Darazinda, District D.I.Khan",
+    "Procurement, Installation, and Commissioning of CCTV Surveillance Systems at Archaeological Sites in",
+    "Package-11: Construction of Tehsil Complex Sadda, District Lower Kurram"
    ]
   },
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2111,
+   "fetched": 2097,
    "relevant": 11,
    "sample_titles": [
-    "T-103 Category-I (4-cal/cm2) uniform including winter jacket",
-    "T-104 Clip on Power Factor, kW, Volt & Ampere Meter",
-    "Procurement of Electromedical Equipments.",
-    "T-105 Rain Coat"
+    "Procurement of Additives for PSO Lubricants Blending (IMP-66)",
+    "WAPDA TARBELA DAM PRD NO. 165",
+    "Purchase of material for refurbishing of fume hood and blower",
+    "Procurement of Cabinet type Floor Standing AC Units."
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 101,
+   "fetched": 100,
    "relevant": 1,
    "sample_titles": [
-    "APPOINTMENT OF TAX ADVISOR FOR FY 2026-27 & 2027-28",
-    "REQUEST FOR PROPOSAL (RFP) FOR CONSULTANCY SERVICES FOR ESTABLISHMENT, OPERATION AND MANA...",
     "Engagement of a Consultancy Firm to Establish the Development Center for State Bank of Pak...",
-    "Request for proposal (RFP) for hiring of consultants for market-aligned revision of the Pa..."
+    "Request for proposal (RFP) for hiring of consultants for market-aligned revision of the Pa...",
+    "MM-44 Procurement of an External Quality Assessment (EQA) Firm for Internal Audit Director...",
+    "FEATURE COMPARISON OF IN-HOUSE DEVELOPED SOFTWARE’S WITH OFF THE SHELF SYSTEMS / SOFTWAR..."
    ]
   },
   "epads_kp": {
@@ -48,12 +48,12 @@
    "status": "ok",
    "message": "",
    "fetched": 499,
-   "relevant": 1,
+   "relevant": 3,
    "sample_titles": [
-    "Ministry of Defence Construction of Hostel Accomodation M/s. AAJ eEnterprise's & J.J. (Pvt), Ltd, Su",
-    "Ministry of Commerce Provision and Installation of Internet Bandwidth at NAFSA Secretariat, TF Compl",
-    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 2X2 DUCT LINE WITH MANHOLES FROM ALI ",
-    "Sui Northern Gas Pipelines Limited (SNGPL) Tea Material M/S. ORGANIZED SERVICES (PVT) LTD., ISLAMABA"
+    "COMSATS University Islamabad Farthwork Leveling of Land for Layout of New Building at COMSATS Univer",
+    "Ministry of Maritime Affairs Infrastructure Works of Off-Dock Terminal at Gwadar Saleh Techno Enterp",
+    "COMSATS University Islamabad Supply, Installation, Testing and Commissioning of 160 KW Hybrid Solar ",
+    "Ministry of Defence Construction of Hostel Accomodation M/s. AAJ eEnterprise's & J.J. (Pvt), Ltd, Su"
    ]
   },
   "punjab_eproc": {
@@ -90,22 +90,22 @@
    "fetched": 60,
    "relevant": 0,
    "sample_titles": [
+    "Civil Work",
+    "supply of spare parts and repair & maintenance work of NATCO vehicles",
     "Normal Repair of Government Vehicks GZR-1I DMR- 90 DMR-900 DMR-800 DMR-880 GLT-2639 DMR- 870 DMR-236",
-    "Repair of 460 ft span suspension bridge over Hunza-Nagar River at Chalt pain",
-    "Consultancy services for feasibility study and detailed engineering design: (1) sewerage system at M",
-    "Imp/Widening of road from Changmar Bridge to Tota Imtiaz Lake.(Const. of Rigid/RCC pavement on Chamn"
+    "Repair of 460 ft span suspension bridge over Hunza-Nagar River at Chalt pain"
    ]
   },
   "ajk_ppra": {
    "status": "ok",
    "message": "",
-   "fetched": 41,
+   "fetched": 42,
    "relevant": 0,
    "sample_titles": [
-    "Maintenance of Vehicle",
-    "Hiring of Services for Disposal of Solid Waste",
-    "Hiring of Testing Agency to Conduct Tests for Recruitment",
-    "Repair of Vehicle"
+    "Procurement of Printed Bill Forms for Electricity Consumers (DG Commercial)",
+    "Auction of Furniture/ Electrical Machinery/ Tyres/ Batteries Etc",
+    "Tender for Works (3)",
+    "Maintenance of Vehicle"
    ]
   },
   "ted": {
@@ -147,24 +147,23 @@
   "fbr": {
    "status": "ok",
    "message": "",
-   "fetched": 2180,
+   "fetched": 2182,
    "relevant": 1,
    "sample_titles": [
-    "Invitation to Bid/Proposal from Eligible State-Owned Entity:Provision of End-to-End Unique Identific",
+    "Hiring of a Social Media Firm for Social Media Content Creation on a Monthly Retainer Basis",
     "Standard Bidding Document",
-    "Minutes of the Pre-bid Meeting",
-    "Corrigendum No. 1"
+    "Invitation to Bid/Proposal from Eligible State-Owned Entity:Provision of End-to-End Unique Identific",
+    "Standard Bidding Document"
    ]
   },
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 3,
-   "relevant": 1,
+   "fetched": 2,
+   "relevant": 0,
    "sample_titles": [
-    "FCC says constitution empowers it to call for any case record",
-    "LUMS secures grant from Gates Foundation to set up Global Edge AI Lab",
-    "Vehicle superdari does not confer ownership rights: LHC"
+    "FBR Shuts Private Companies Out of Critical Tax Services Contract",
+    "Call for major reforms to restore public confidence in insurance sector"
    ]
   },
   "moitt": {
