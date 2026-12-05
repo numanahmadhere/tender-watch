@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-04T09:21+05:00",
+ "run_at": "2026-12-05T17:00+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -7,34 +7,34 @@
    "fetched": 300,
    "relevant": 3,
    "sample_titles": [
-    "Package-13: Construction of District Complex Parachinar, District Kurram",
-    "Package-14: Construction of Tehsil Complex Darazinda, District D.I.Khan",
-    "Procurement, Installation, and Commissioning of CCTV Surveillance Systems at Archaeological Sites in",
-    "Package-11: Construction of Tehsil Complex Sadda, District Lower Kurram"
+    "Procurement of office Equipments for SIDA, AWBs, FOs and Irrigation Department as per following deti",
+    "Procurement of office Equipments for SIDA, AWBs, FOs and Irrigation Department as per following deti",
+    "DGPS Survey for Green Property Certificate and Registered Documents DG Khan Division",
+    "DGPS Survey for Green Property Certificate and Registered Documents Multan Division"
    ]
   },
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2097,
+   "fetched": 2109,
    "relevant": 11,
    "sample_titles": [
-    "Procurement of Additives for PSO Lubricants Blending (IMP-66)",
-    "WAPDA TARBELA DAM PRD NO. 165",
-    "Purchase of material for refurbishing of fume hood and blower",
-    "Procurement of Cabinet type Floor Standing AC Units."
+    "Purchase of New Lab Equipment for NUST (MCE) Risalpur",
+    "TENDER FOR PROCUREMENT OF SERVICES REQUIRED FOR MAJOR OVERHAULING OF BOTH MAIN ENGINE GEARBOX (PORT ",
+    "Construction of Security Guard Room at 132 Kv Grid Station Sanghar HESCO",
+    "Construction of Security Guard Room at 132 Kv Grid Station New Matli HESCO"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 100,
+   "fetched": 123,
    "relevant": 1,
    "sample_titles": [
-    "Engagement of a Consultancy Firm to Establish the Development Center for State Bank of Pak...",
-    "Request for proposal (RFP) for hiring of consultants for market-aligned revision of the Pa...",
     "MM-44 Procurement of an External Quality Assessment (EQA) Firm for Internal Audit Director...",
-    "FEATURE COMPARISON OF IN-HOUSE DEVELOPED SOFTWARE’S WITH OFF THE SHELF SYSTEMS / SOFTWAR..."
+    "HIRING OF SAP CONSULTANCY SERVICES FIRM FOR DEVELOPING TRAINING MANUAL AND IMPARTING TRAI...",
+    "FEATURE COMPARISON OF IN-HOUSE DEVELOPED SOFTWARE’S WITH OFF THE SHELF SYSTEMS / SOFTWAR...",
+    "ENGAGEMENT OF LEGAL COUNSEL FOR REPRESENTATION OF PRCL BEFORE THE COMPETENT JUDICIAL FORUM"
    ]
   },
   "epads_kp": {
@@ -90,22 +90,22 @@
    "fetched": 60,
    "relevant": 0,
    "sample_titles": [
-    "Civil Work",
-    "supply of spare parts and repair & maintenance work of NATCO vehicles",
-    "Normal Repair of Government Vehicks GZR-1I DMR- 90 DMR-900 DMR-800 DMR-880 GLT-2639 DMR- 870 DMR-236",
-    "Repair of 460 ft span suspension bridge over Hunza-Nagar River at Chalt pain"
+    "Mitigation & Relief work(s) Services",
+    "Missing Facilities for PHQ Hospital Gilgit",
+    "\"Construction of Wheat Storage Facility at I-11 Islamabad\".",
+    "Establishment of Seed Bank of Medicinal and Aromatic Plants (MAPs) at DFO Office, Astore"
    ]
   },
   "ajk_ppra": {
    "status": "ok",
    "message": "",
-   "fetched": 42,
+   "fetched": 41,
    "relevant": 0,
    "sample_titles": [
+    "Establishment of Catheterization Lab FY 2026-27 (DG Health) (9)",
     "Procurement of Printed Bill Forms for Electricity Consumers (DG Commercial)",
     "Auction of Furniture/ Electrical Machinery/ Tyres/ Batteries Etc",
-    "Tender for Works (3)",
-    "Maintenance of Vehicle"
+    "Tender for Works (3)"
    ]
   },
   "ted": {
@@ -135,13 +135,13 @@
   "pitb": {
    "status": "ok",
    "message": "",
-   "fetched": 29,
+   "fetched": 30,
    "relevant": 0,
    "sample_titles": [
+    "PROCUREMENT OF NETWORKING SOLUTION ON TURNKEY BASIS FOR CHILDREN HOSPITAL, RAWALPINDI PROEJCT (ITOPS",
     "PROCUREMENT OF VIDEO MANAGEMENT SYSTEM (VMS), STORAGE BACKUP AND POWER BACKUP SYSTEM FOR THE CENTRAL",
     "DESIGN, DEVELOPMENT, SUPPLY, INSTALLATION, INTEGRATION AND COMMISSIONING OF INTERACTIVE AND IMMERSIV",
-    "Corrigendum - PROVISIONING OF CONSULTANCY SERVICES FOR PAYMENT CARD INDUSTRY (“PCI”) AND DATA SECURI",
-    "PROCUREMENT OF IT HARDWARE/IT EQUIPMENT FOR PITB NDP UNDER FRAMEWORK CONTRACT (NDP – 10)"
+    "Corrigendum - PROVISIONING OF CONSULTANCY SERVICES FOR PAYMENT CARD INDUSTRY (“PCI”) AND DATA SECURI"
    ]
   },
   "fbr": {
@@ -162,7 +162,7 @@
    "fetched": 2,
    "relevant": 0,
    "sample_titles": [
-    "FBR Shuts Private Companies Out of Critical Tax Services Contract",
+    "Nepra rejects costly coal deal at Port Qasim plant",
     "Call for major reforms to restore public confidence in insurance sector"
    ]
   },
