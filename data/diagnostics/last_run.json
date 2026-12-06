@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-05T17:00+05:00",
+ "run_at": "2026-12-06T16:58+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2109,
+   "fetched": 2054,
    "relevant": 11,
    "sample_titles": [
-    "Purchase of New Lab Equipment for NUST (MCE) Risalpur",
-    "TENDER FOR PROCUREMENT OF SERVICES REQUIRED FOR MAJOR OVERHAULING OF BOTH MAIN ENGINE GEARBOX (PORT ",
-    "Construction of Security Guard Room at 132 Kv Grid Station Sanghar HESCO",
-    "Construction of Security Guard Room at 132 Kv Grid Station New Matli HESCO"
+    "Stationary Items",
+    "Rate Running Contract for Repair/ Rewinding of Electric transformers, repair, maintenance of SCADA s",
+    "Providing/Installation of new submersible motor/Pumps of different capacity for various tube well at",
+    "SUPPLY OF STORE MATERIAL FOR VARIOUS TUBE WELLS OF PRODUCTION DIVISION-II ISLAMABAD"
    ]
   },
   "epads_federal": {
@@ -33,8 +33,8 @@
    "sample_titles": [
     "MM-44 Procurement of an External Quality Assessment (EQA) Firm for Internal Audit Director...",
     "HIRING OF SAP CONSULTANCY SERVICES FIRM FOR DEVELOPING TRAINING MANUAL AND IMPARTING TRAI...",
-    "FEATURE COMPARISON OF IN-HOUSE DEVELOPED SOFTWARE’S WITH OFF THE SHELF SYSTEMS / SOFTWAR...",
-    "ENGAGEMENT OF LEGAL COUNSEL FOR REPRESENTATION OF PRCL BEFORE THE COMPETENT JUDICIAL FORUM"
+    "ENGAGEMENT OF LEGAL COUNSEL FOR REPRESENTATION OF PRCL BEFORE THE COMPETENT JUDICIAL FORUM",
+    "FEATURE COMPARISON OF IN-HOUSE DEVELOPED SOFTWARE’S WITH OFF THE SHELF SYSTEMS / SOFTWAR..."
    ]
   },
   "epads_kp": {
@@ -47,7 +47,7 @@
   "epms_awards": {
    "status": "ok",
    "message": "",
-   "fetched": 499,
+   "fetched": 500,
    "relevant": 3,
    "sample_titles": [
     "COMSATS University Islamabad Farthwork Leveling of Land for Layout of New Building at COMSATS Univer",
@@ -159,11 +159,13 @@
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 2,
+   "fetched": 4,
    "relevant": 0,
    "sample_titles": [
+    "SNGPL Increases LPG Cylinder Prices by 30% Across Three Regions",
     "Nepra rejects costly coal deal at Port Qasim plant",
-    "Call for major reforms to restore public confidence in insurance sector"
+    "Minister seeks investment in blue economy",
+    "WB targets $100b package for poorest"
    ]
   },
   "moitt": {
