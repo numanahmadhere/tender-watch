@@ -1,40 +1,40 @@
 {
- "run_at": "2026-12-07T18:32+05:00",
+ "run_at": "2026-12-08T19:30+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
    "message": "",
    "fetched": 300,
-   "relevant": 1,
+   "relevant": 2,
    "sample_titles": [
-    "Procurement of office Equipments for SIDA, AWBs, FOs and Irrigation Department as per following deti",
-    "Procurement of office Equipments for SIDA, AWBs, FOs and Irrigation Department as per following deti",
-    "DGPS Survey for Green Property Certificate and Registered Documents DG Khan Division",
-    "DGPS Survey for Green Property Certificate and Registered Documents Multan Division"
+    "Hiring of Consultancy Services (Firm) for the Design validation, Procurement Assistance and Supervis",
+    "Rehabilitation of Flood Protection Bund for Dera Allah Yar Town and Realignment of Jhat Pat Main Dra",
+    "Restoration of Flood Protection Bund Gandawah Town, District Jhal Magsi (Package VI Lot-II)",
+    "Procurement of Instruments/ equipment/chemicals for strengthening diagnostic and Research laboratory"
    ]
   },
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2059,
-   "relevant": 11,
+   "fetched": 2116,
+   "relevant": 10,
    "sample_titles": [
-    "INTERNATIONAL TENDER FOR PROVISION OF HIGH-SPEED INTERNET SERVICES FOR PNSC MANAGED VESSELS",
-    "Sig, Ration, Med, Med Disposable, Med Lab Kit & implant",
-    "WAPDA NAULONG DAM PRD NO. 162",
-    "Procurement of B, C VEHS, ENGR, CIED,SECY EQPT & EXPENDABLE Items"
+    "Procurement of Air-to-Water Chiller for Hydronic Thermal Radiant System for Low-Cost Air Conditionin",
+    "Secondry Verticaloil Damper for TSK Bogies",
+    "Procurement of Miscellaneous Tools/ Updated Procurement Plan",
+    "Purchase of stationary and medical items"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 102,
-   "relevant": 0,
+   "fetched": 107,
+   "relevant": 1,
    "sample_titles": [
-    "EXPRESSION OF INTEREST (EOI) FOR ENGAGEMENT OF ISO27001, ISO27701, ISO42001 AND ISO22301 C...",
     "HIRING THE SERVICES OF CONSULTANT FOR PREPARATION OF FEASIBILITY REPORT FOR CONSTRUCTION O...",
     "Hiring of a consulting firm for organizational review and workforce optimization of PPMC",
-    "Procurement of Consultancy Services for Financial Process Mapping & Controls Framework of ..."
+    "Procurement of Consultancy Services for Financial Process Mapping & Controls Framework of ...",
+    "EXPRESSION OF INTEREST (EOI)-THIRD PARTY VALIDATION (TPV) SERVICES FOR NON-SOLAR WORKS OF ..."
    ]
   },
   "epads_kp": {
@@ -50,10 +50,10 @@
    "fetched": 500,
    "relevant": 2,
    "sample_titles": [
-    "Islamabad Electric Supply Company (IESCO) TENDER FOR HT/LT STRUCTURES FOR VILLAGE ELECTRIFICATION SC",
-    "COMSATS University Islamabad Farthwork Leveling of Land for Layout of New Building at COMSATS Univer",
-    "Ministry of Maritime Affairs Infrastructure Works of Off-Dock Terminal at Gwadar Saleh Techno Enterp",
-    "COMSATS University Islamabad Supply, Installation, Testing and Commissioning of 160 KW Hybrid Solar "
+    "Islamabad Electric Supply Company (IESCO) TENDER FOR OF HT/LT STRUCTURES AND HT/LT PC SPUN POLES IN ",
+    "Islamabad Electric Supply Company (IESCO) TENDER FOR 2X2 & 2X3 DUCT LINES, 1ST CLASS BRICKS, COARSE ",
+    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 2X3 DUCT LINE WITH MANHOLES, PLINTH /",
+    "Pakistan Security Printing Corporaion (PSPC) Procurement of Coolant for Diesel Generator Radiator ES"
    ]
   },
   "punjab_eproc": {
@@ -65,7 +65,7 @@
   },
   "kppra": {
    "status": "error",
-   "message": "network: ConnectTimeout",
+   "message": "network: ConnectionError",
    "fetched": 0,
    "relevant": 0,
    "sample_titles": []
@@ -90,22 +90,22 @@
    "fetched": 60,
    "relevant": 0,
    "sample_titles": [
-    "feasibility study for 1.5 MW HPP Nilt & 1.5 MW HPP Chaprote Halqa-IV Nagar",
-    "Extension of Road from Sewerage Treatment Plant to KKH Gilgit and Adjoining Link Roads.",
-    "Mitigation & Relief work(s) Services",
-    "Missing Facilities for PHQ Hospital Gilgit"
+    "Civil Work",
+    "Construction of CKNP VIRC Buildings at Hisper and Minapin District Nagar.",
+    "civil works",
+    "feasibility study for 1.5 MW HPP Nilt & 1.5 MW HPP Chaprote Halqa-IV Nagar"
    ]
   },
   "ajk_ppra": {
    "status": "ok",
    "message": "",
-   "fetched": 46,
+   "fetched": 50,
    "relevant": 0,
    "sample_titles": [
-    "Beautification & Development of Parks, Installation of Solar Street Lights/ Street Poles/ Surface mo",
-    "Hiring of Consultant Firm for the Estimation of Gross Domestic Product (GDP) for AJ&K",
-    "Consultancy Services (2)",
-    "Hiring of Testing Agency to Conduct Tests for Recruitment"
+    "Up-gradation of Accident & Emergency Department at AIMS Muzaffarabad",
+    "Construction of Slaughter House at Ambore, Muzaffarabad",
+    "Establishment of Rest Area along Kohala Muzaffarabad Road",
+    "Printing & Supply of Table/ Wall Calendars for the year 2027"
    ]
   },
   "ted": {
@@ -135,34 +135,36 @@
   "pitb": {
    "status": "ok",
    "message": "",
-   "fetched": 29,
+   "fetched": 30,
    "relevant": 0,
    "sample_titles": [
+    "PROVISIONING OF OPERATIONS & MAINTENANCE (O&M) SUPPORT SERVICES WITH WARRANTIES & EQUIPMENT FOR PITB",
     "Addendum-02 - Establishment of Disaster Recovery Data Center at PITB Multan (DC-07)",
     "PROCUREMENT OF IT HARDWARE/IT EQUIPMENT FOR CHILDREN HOSPITAL, RAWALPINDI PROEJCT (ITOPS-17)",
-    "PROVISIONING OF SERVICES (CONTACT CENTER AGENTS - BASIC PROFICIENCY) FOR PROJECT TITLED “CM COMPLAIN",
-    "PROCUREMENT OF NETWORKING SOLUTION ON TURNKEY BASIS FOR CHILDREN HOSPITAL, RAWALPINDI PROEJCT (ITOPS"
+    "PROVISIONING OF SERVICES (CONTACT CENTER AGENTS - BASIC PROFICIENCY) FOR PROJECT TITLED “CM COMPLAIN"
    ]
   },
   "fbr": {
    "status": "ok",
    "message": "",
-   "fetched": 2182,
+   "fetched": 2185,
    "relevant": 1,
    "sample_titles": [
-    "Hiring of a Social Media Firm for Social Media Content Creation on a Monthly Retainer Basis",
-    "Standard Bidding Document",
     "Invitation to Bid/Proposal from Eligible State-Owned Entity:Provision of End-to-End Unique Identific",
-    "Standard Bidding Document"
+    "Standard Bidding Document",
+    "Minutes of the Pre-bid Meeting",
+    "Corrigendum No. 1"
    ]
   },
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 2,
+   "fetched": 4,
    "relevant": 0,
    "sample_titles": [
-    "Nepra rejects costly coal deal at Port Qasim plant",
+    "High energy costs, expensive financing hit export growth",
+    "Mariah Carey wins attorneys' fees in 'All I Want for Christmas Is You' case",
+    "Mohmand Dam cost rises to Rs666b",
     "WB targets $100b package for poorest"
    ]
   },
