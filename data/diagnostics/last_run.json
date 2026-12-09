@@ -1,40 +1,40 @@
 {
- "run_at": "2026-12-08T19:30+05:00",
+ "run_at": "2026-12-09T21:49+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
    "message": "",
    "fetched": 300,
-   "relevant": 2,
+   "relevant": 3,
    "sample_titles": [
+    "Procurement of anti-parasitic drugs, injections and medical consumables for control of internal and ",
+    "Selection of firm for establishing Livestock dashboards (ICT centers) aligned with all field offices",
     "Hiring of Consultancy Services (Firm) for the Design validation, Procurement Assistance and Supervis",
-    "Rehabilitation of Flood Protection Bund for Dera Allah Yar Town and Realignment of Jhat Pat Main Dra",
-    "Restoration of Flood Protection Bund Gandawah Town, District Jhal Magsi (Package VI Lot-II)",
-    "Procurement of Instruments/ equipment/chemicals for strengthening diagnostic and Research laboratory"
+    "Rehabilitation of Flood Protection Bund for Dera Allah Yar Town and Realignment of Jhat Pat Main Dra"
    ]
   },
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2116,
-   "relevant": 10,
+   "fetched": 2184,
+   "relevant": 8,
    "sample_titles": [
-    "Procurement of Air-to-Water Chiller for Hydronic Thermal Radiant System for Low-Cost Air Conditionin",
-    "Secondry Verticaloil Damper for TSK Bogies",
-    "Procurement of Miscellaneous Tools/ Updated Procurement Plan",
-    "Purchase of stationary and medical items"
+    "CCTV CAMERAS SYSTEM WITH COMPLETE ALLIED EQUIPMENTS/ACCESSORIES WITH UPS AND BATTERIES",
+    "Purchase of UPS 10 KVA, Desktop Pcs, RAM, SSD",
+    "SPECIAL REPAIR TO COMMITTEE ROOM DIVISIONAL SUPERINTENDENT OFFICE IN THE SECTION OF INSPECTOR OF WOR",
+    "ICB-13 Procurement of Power Cable 1000 MCM (Estimated cost amounting to Rs. 160M ) including GST & a"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 107,
+   "fetched": 100,
    "relevant": 1,
    "sample_titles": [
-    "HIRING THE SERVICES OF CONSULTANT FOR PREPARATION OF FEASIBILITY REPORT FOR CONSTRUCTION O...",
-    "Hiring of a consulting firm for organizational review and workforce optimization of PPMC",
     "Procurement of Consultancy Services for Financial Process Mapping & Controls Framework of ...",
-    "EXPRESSION OF INTEREST (EOI)-THIRD PARTY VALIDATION (TPV) SERVICES FOR NON-SOLAR WORKS OF ..."
+    "EXPRESSION OF INTEREST (EOI)-THIRD PARTY VALIDATION (TPV) SERVICES FOR NON-SOLAR WORKS OF ...",
+    "Engagement of Individual HR Consultant",
+    "Janitorial services"
    ]
   },
   "epads_kp": {
@@ -47,13 +47,13 @@
   "epms_awards": {
    "status": "ok",
    "message": "",
-   "fetched": 500,
-   "relevant": 2,
+   "fetched": 499,
+   "relevant": 3,
    "sample_titles": [
+    "Pakistan Security Printing Corporaion (PSPC) T-4222/26/ABZ SUPPLY OF TYRES ORCA ENTERPRISES",
+    "Pakistan Security Printing Corporaion (PSPC) T-4222/26/ABZ SUPPLY OF TYRES SURIYA MOTORS",
     "Islamabad Electric Supply Company (IESCO) TENDER FOR OF HT/LT STRUCTURES AND HT/LT PC SPUN POLES IN ",
-    "Islamabad Electric Supply Company (IESCO) TENDER FOR 2X2 & 2X3 DUCT LINES, 1ST CLASS BRICKS, COARSE ",
-    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 2X3 DUCT LINE WITH MANHOLES, PLINTH /",
-    "Pakistan Security Printing Corporaion (PSPC) Procurement of Coolant for Diesel Generator Radiator ES"
+    "Islamabad Electric Supply Company (IESCO) TENDER FOR 2X2 & 2X3 DUCT LINES, 1ST CLASS BRICKS, COARSE "
    ]
   },
   "punjab_eproc": {
@@ -90,22 +90,22 @@
    "fetched": 60,
    "relevant": 0,
    "sample_titles": [
-    "Civil Work",
-    "Construction of CKNP VIRC Buildings at Hisper and Minapin District Nagar.",
-    "civil works",
-    "feasibility study for 1.5 MW HPP Nilt & 1.5 MW HPP Chaprote Halqa-IV Nagar"
+    "Construction of CF Working Plan Office at 2nd Floor of CCF office GB",
+    "repair/ maintenance of Government Vehicles of GBHEW Division Water and Power Department Gilgit",
+    "Pakistan Asaan Khidmat Center Skardu",
+    "Civil Work"
    ]
   },
   "ajk_ppra": {
    "status": "ok",
    "message": "",
-   "fetched": 50,
+   "fetched": 49,
    "relevant": 0,
    "sample_titles": [
-    "Up-gradation of Accident & Emergency Department at AIMS Muzaffarabad",
-    "Construction of Slaughter House at Ambore, Muzaffarabad",
-    "Establishment of Rest Area along Kohala Muzaffarabad Road",
-    "Printing & Supply of Table/ Wall Calendars for the year 2027"
+    "Procurement of I.T Equipments",
+    "Tender for Services (2)",
+    "Construction of Approach PCC Road Main Road to Army Public School Sawan Length 240 Rft",
+    "Up-gradation of Accident & Emergency Department at AIMS Muzaffarabad"
    ]
   },
   "ted": {
@@ -135,36 +135,35 @@
   "pitb": {
    "status": "ok",
    "message": "",
-   "fetched": 30,
+   "fetched": 28,
    "relevant": 0,
    "sample_titles": [
+    "Corrigendum - PROCUREMENT OF IT EQUIPMENT / IT HARDWARE FOR A PROJECT IMPLEMENTED BY PITB (EGOV-26)",
     "PROVISIONING OF OPERATIONS & MAINTENANCE (O&M) SUPPORT SERVICES WITH WARRANTIES & EQUIPMENT FOR PITB",
     "Addendum-02 - Establishment of Disaster Recovery Data Center at PITB Multan (DC-07)",
-    "PROCUREMENT OF IT HARDWARE/IT EQUIPMENT FOR CHILDREN HOSPITAL, RAWALPINDI PROEJCT (ITOPS-17)",
-    "PROVISIONING OF SERVICES (CONTACT CENTER AGENTS - BASIC PROFICIENCY) FOR PROJECT TITLED “CM COMPLAIN"
+    "PROCUREMENT OF IT HARDWARE/IT EQUIPMENT FOR CHILDREN HOSPITAL, RAWALPINDI PROEJCT (ITOPS-17)"
    ]
   },
   "fbr": {
    "status": "ok",
    "message": "",
-   "fetched": 2185,
+   "fetched": 2189,
    "relevant": 1,
    "sample_titles": [
-    "Invitation to Bid/Proposal from Eligible State-Owned Entity:Provision of End-to-End Unique Identific",
+    "REQUEST FOR PROPOSAL for Operations and Maintenance Services of Gantry-Type Fixed Container Scanners",
     "Standard Bidding Document",
-    "Minutes of the Pre-bid Meeting",
-    "Corrigendum No. 1"
+    "Invitation to Bid/Proposal from Eligible State-Owned Entity:Provision of End-to-End Unique Identific",
+    "Standard Bidding Document"
    ]
   },
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 4,
+   "fetched": 3,
    "relevant": 0,
    "sample_titles": [
     "High energy costs, expensive financing hit export growth",
-    "Mariah Carey wins attorneys' fees in 'All I Want for Christmas Is You' case",
-    "Mohmand Dam cost rises to Rs666b",
+    "Business leaders call for innovation, corporate governance to boost global competitiveness",
     "WB targets $100b package for poorest"
    ]
   },
