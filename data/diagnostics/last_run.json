@@ -1,40 +1,40 @@
 {
- "run_at": "2026-12-10T23:17+05:00",
+ "run_at": "2026-12-12T00:39+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
    "message": "",
    "fetched": 300,
-   "relevant": 3,
+   "relevant": 2,
    "sample_titles": [
     "Microsoft Remote Desktop Servers (RDS) Client Access Licenses for FBR Data Center.",
-    "Features Enhancement in State Land Management System",
     "Direct Contracting with M/s Siemens Pakistan for Ten (10) Licenses of PSS/E Version 36 for Three (03",
+    "Features Enhancement in State Land Management System",
     "Procurement of anti-parasitic drugs, injections and medical consumables for control of internal and "
    ]
   },
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2293,
-   "relevant": 7,
+   "fetched": 2145,
+   "relevant": 5,
    "sample_titles": [
-    "Procurement of Plastic Raw Material",
-    "Procurement of Uniforms",
-    "TE No.0018-LP-57-Pur-MGFY",
-    "Tender Notice for Renovation / Civil Work at TV Centres Lahore, Peshawar & Karachi, PTV HQ Islamabad"
+    "Solar System",
+    "INTERNATIONAL TENDER FOR PROCUREMENT OF MISCELLANEOUS WIRES FOR PNSC VESSEL CHITRAL AT ZHOUSHAN LONG",
+    "NADRA SITE Office ( Acquiring the Rental Office Space )",
+    "E&M Works"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 104,
-   "relevant": 1,
+   "fetched": 100,
+   "relevant": 0,
    "sample_titles": [
-    "EXPRESSION OF INTEREST (EOI)-THIRD PARTY VALIDATION (TPV) SERVICES FOR NON-SOLAR WORKS OF ...",
-    "Engagement of Individual HR Consultant",
     "Janitorial services",
-    "CONSULTANCY SERVICES FOR INSTITUTIONAL AND ACADEMIC TRANSFORMATION OF THE CIVIL AVIATION T..."
+    "CONSULTANCY SERVICES FOR INSTITUTIONAL AND ACADEMIC TRANSFORMATION OF THE CIVIL AVIATION T...",
+    "Hiring of Multidisciplinary Consultancy Services for Planning and Complete Design of the P...",
+    "Hiring of Consulting Firm to Conduct Institutional Performance Evaluation of NDRMF (2016-2..."
    ]
   },
   "epads_kp": {
@@ -47,13 +47,13 @@
   "epms_awards": {
    "status": "ok",
    "message": "",
-   "fetched": 498,
-   "relevant": 3,
+   "fetched": 497,
+   "relevant": 1,
    "sample_titles": [
+    "Pakistan Security Printing Corporaion (PSPC) T-4235/26/ABZ HIRING SERVICES FOR RENTAL CHILLER WITH A",
+    "Pakistan Security Printing Corporaion (PSPC) T-4238/26/ABZ HIRING SERVICES OF A CONSULTANT FOR EMPLO",
     "Federal Shariat Court Procurement of Stationery, Miscellaneous/Cleaning Items, Water Bottle Refills,",
-    "Federal Shariat Court Procurement of Stationery, Miscellaneous/Cleaning Items, Water Bottle Refills,",
-    "Pakistan Security Printing Corporaion (PSPC) T 2422-C/26/MK M/s. United Waste Management (Private) L",
-    "National Telecommunication Corporation (NTC) Auction of 06x Motorcycles of NTC HQs Insaaf Old Scrap "
+    "Federal Shariat Court Procurement of Stationery, Miscellaneous/Cleaning Items, Water Bottle Refills,"
    ]
   },
   "punjab_eproc": {
@@ -90,10 +90,10 @@
    "fetched": 60,
    "relevant": 0,
    "sample_titles": [
+    "Civil Work",
+    "Supply of IT Equipment",
     "Work Const Of Wheat Storage Facilities at I-II Islamabad",
-    "Procurement of Goods and Services",
-    "Investment of GB Lawyers' (Contributory) Welfare Endowment Fund",
-    "Construction of civil and session courts/residential accommodation of Sub Division Gojal, Hunza (Con"
+    "Procurement of Goods and Services"
    ]
   },
   "ajk_ppra": {
@@ -102,18 +102,20 @@
    "fetched": 50,
    "relevant": 1,
    "sample_titles": [
-    "Procurement of Stationery & Printing of Examination Material (Elementary Education Board Bagh)",
-    "Repair of Lifts for Kashmir Lodges Building Islamabad",
-    "Procurement of 15KV, 1000 MCM, AI. Conductor, Single Core, XLPE Power Cable (Grid Tranmission Lines)",
-    "Procurement of Uniform & Liveries (CPO)"
+    "Hiring of Consultancy Services for Master Planning of Tourist Potential Sites of AJ&K (3)",
+    "Hiring of Consultancy Services for Clean Tourism AJK PRogramme",
+    "Tender for Goods",
+    "Repair of Electro Medical Equipment & Procurement of ELectromedical Equipment (2)"
    ]
   },
   "ted": {
-   "status": "experimental",
-   "message": "no records parsed yet; run in discover mode and share the snapshot",
-   "fetched": 0,
+   "status": "ok",
+   "message": "",
+   "fetched": 1,
    "relevant": 0,
-   "sample_titles": []
+   "sample_titles": [
+    "Pakistan – Project management consultancy services – EU Cooperation Facility for Pakistan"
+   ]
   },
   "contracts_finder": {
    "status": "experimental",
@@ -135,36 +137,34 @@
   "pitb": {
    "status": "ok",
    "message": "",
-   "fetched": 28,
+   "fetched": 30,
    "relevant": 0,
    "sample_titles": [
+    "PROCUREMENT OF IT HARDWARE / IT EQUIPMENT ON TURNKEY BASIS FOR A PROJECT IMPLEMENTED BY PITB (ITOPS-",
+    "PROCUREMENT OF FURNITURE & RENOVATION WORK ON A TURNKEY BASIS FOR DATA CENTER PITB (DC-10)",
     "Corrigendum - PROCUREMENT OF IT EQUIPMENT / IT HARDWARE FOR A PROJECT IMPLEMENTED BY PITB (EGOV-26)",
-    "PROVISIONING OF OPERATIONS & MAINTENANCE (O&M) SUPPORT SERVICES WITH WARRANTIES & EQUIPMENT FOR PITB",
-    "Addendum-02 - Establishment of Disaster Recovery Data Center at PITB Multan (DC-07)",
-    "PROCUREMENT OF IT HARDWARE/IT EQUIPMENT FOR CHILDREN HOSPITAL, RAWALPINDI PROEJCT (ITOPS-17)"
+    "PROVISIONING OF OPERATIONS & MAINTENANCE (O&M) SUPPORT SERVICES WITH WARRANTIES & EQUIPMENT FOR PITB"
    ]
   },
   "fbr": {
    "status": "ok",
    "message": "",
-   "fetched": 2189,
+   "fetched": 2190,
    "relevant": 1,
    "sample_titles": [
+    "Tender Notice No. 01/2026-27 for Procurement of Office/Computer Stationery and Uniforms at Regional ",
     "REQUEST FOR PROPOSAL for Operations and Maintenance Services of Gantry-Type Fixed Container Scanners",
     "Standard Bidding Document",
-    "Invitation to Bid/Proposal from Eligible State-Owned Entity:Provision of End-to-End Unique Identific",
-    "Standard Bidding Document"
+    "Invitation to Bid/Proposal from Eligible State-Owned Entity:Provision of End-to-End Unique Identific"
    ]
   },
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 3,
+   "fetched": 1,
    "relevant": 0,
    "sample_titles": [
-    "US to Review Rejected Visa Applications From Pakistan",
-    "Fed rate hike exposes Trump's dimming influence over US central bank",
-    "ADB approves $500 million credit-enhancement support for India's infrastructure bonds"
+    "Lone bid received for Guddu plant’s revival"
    ]
   },
   "moitt": {
