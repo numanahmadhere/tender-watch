@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-12T00:39+05:00",
+ "run_at": "2026-12-12T23:18+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -7,34 +7,34 @@
    "fetched": 300,
    "relevant": 2,
    "sample_titles": [
-    "Microsoft Remote Desktop Servers (RDS) Client Access Licenses for FBR Data Center.",
-    "Direct Contracting with M/s Siemens Pakistan for Ten (10) Licenses of PSS/E Version 36 for Three (03",
-    "Features Enhancement in State Land Management System",
-    "Procurement of anti-parasitic drugs, injections and medical consumables for control of internal and "
+    "Contract Manager - Lot 3 (K-IV Augmentation Works)",
+    "Consultancy Services for Conducting Customer Satisfaction Surveys for KW&SC",
+    "Contract Manager - Lot 2 (K-IV Augmentation Works)",
+    "Hiring of Consultant Firm to Develop Early Childhood Care (ECE) Policy"
    ]
   },
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2145,
+   "fetched": 2163,
    "relevant": 5,
    "sample_titles": [
-    "Solar System",
-    "INTERNATIONAL TENDER FOR PROCUREMENT OF MISCELLANEOUS WIRES FOR PNSC VESSEL CHITRAL AT ZHOUSHAN LONG",
-    "NADRA SITE Office ( Acquiring the Rental Office Space )",
-    "E&M Works"
+    "Publication of Tender Military Engineer Services (Army) Gilgit",
+    "ICB-08 Procurement of 132 kV D/C Steel Pole SPA 132 kV D/C Steel Pole SPD 132 kV D/C Steel Pole SPG ",
+    "Parking Stand Back Side / Front Side Green Shadi Hall Fakhr-e-Alam Road, Peshawar Cantt",
+    "PROCUREMENT OF 12 x BODY-WORN CAMERA SYSTEMS"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 100,
+   "fetched": 101,
    "relevant": 0,
    "sample_titles": [
     "Janitorial services",
     "CONSULTANCY SERVICES FOR INSTITUTIONAL AND ACADEMIC TRANSFORMATION OF THE CIVIL AVIATION T...",
     "Hiring of Multidisciplinary Consultancy Services for Planning and Complete Design of the P...",
-    "Hiring of Consulting Firm to Conduct Institutional Performance Evaluation of NDRMF (2016-2..."
+    "Tender - Hiring of a Consultancy Firm for Design and Construction Supervision Services for..."
    ]
   },
   "epads_kp": {
@@ -161,10 +161,12 @@
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 1,
+   "fetched": 3,
    "relevant": 0,
    "sample_titles": [
-    "Lone bid received for Guddu plant’s revival"
+    "Punjab Approves Apple MacBooks for Students Under Laptop Scheme",
+    "Lone bid received for Guddu plant’s revival",
+    "IMF approves $1.2b tranche for Pakistan amid mounting economic risks"
    ]
   },
   "moitt": {
