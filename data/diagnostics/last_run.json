@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-12T23:18+05:00",
+ "run_at": "2026-12-13T22:50+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -7,8 +7,8 @@
    "fetched": 300,
    "relevant": 2,
    "sample_titles": [
-    "Contract Manager - Lot 3 (K-IV Augmentation Works)",
     "Consultancy Services for Conducting Customer Satisfaction Surveys for KW&SC",
+    "Contract Manager - Lot 3 (K-IV Augmentation Works)",
     "Contract Manager - Lot 2 (K-IV Augmentation Works)",
     "Hiring of Consultant Firm to Develop Early Childhood Care (ECE) Policy"
    ]
@@ -16,25 +16,25 @@
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2163,
+   "fetched": 2112,
    "relevant": 5,
    "sample_titles": [
-    "Publication of Tender Military Engineer Services (Army) Gilgit",
-    "ICB-08 Procurement of 132 kV D/C Steel Pole SPA 132 kV D/C Steel Pole SPD 132 kV D/C Steel Pole SPG ",
-    "Parking Stand Back Side / Front Side Green Shadi Hall Fakhr-e-Alam Road, Peshawar Cantt",
-    "PROCUREMENT OF 12 x BODY-WORN CAMERA SYSTEMS"
+    "Tender Notice - Thread Ball / HL",
+    "Supply of Plastic Pallets for Palletized Handling of Cartons and Drums at PSO Lubricant Warehouse Ko",
+    "Supply of Electronic Air Gauges for PSO Retail Outlets at Central Store KTB.",
+    "Supply of Fiberglass Dustbins for PSO Retail Outlets at Central Store KTB."
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 101,
+   "fetched": 100,
    "relevant": 0,
    "sample_titles": [
-    "Janitorial services",
     "CONSULTANCY SERVICES FOR INSTITUTIONAL AND ACADEMIC TRANSFORMATION OF THE CIVIL AVIATION T...",
     "Hiring of Multidisciplinary Consultancy Services for Planning and Complete Design of the P...",
-    "Tender - Hiring of a Consultancy Firm for Design and Construction Supervision Services for..."
+    "Tender - Hiring of a Consultancy Firm for Design and Construction Supervision Services for...",
+    "Hiring of Consulting Firm to Conduct Institutional Performance Evaluation of NDRMF (2016-2..."
    ]
   },
   "epads_kp": {
@@ -161,12 +161,13 @@
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 3,
+   "fetched": 6,
    "relevant": 0,
    "sample_titles": [
+    "KP Freezes Rs. 38 Billion Health Projects, Putting Heart Care and Emergency Wards on Hold",
     "Punjab Approves Apple MacBooks for Students Under Laptop Scheme",
-    "Lone bid received for Guddu plant’s revival",
-    "IMF approves $1.2b tranche for Pakistan amid mounting economic risks"
+    "38th Convocation of PNEC (NUST), CNS urges graduates to lead Pakistan’s drive for indigenous technol",
+    "Lone bid received for Guddu plant’s revival"
    ]
   },
   "moitt": {
