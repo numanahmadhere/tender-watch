@@ -4,7 +4,7 @@
    "deadline": "2026-12-24",
    "first": "2026-12-10",
    "fp": "25ac0b026e2b",
-   "last": "2026-12-13",
+   "last": "2026-12-15",
    "status": "",
    "title": "Procurement of 15KV, 1000 MCM, AI. Conductor, Single Core, XLPE Power Cable (Grid Tranmission Lines)"
   },
@@ -244,16 +244,16 @@
    "deadline": "2026-12-17T15:00",
    "first": "2026-11-30",
    "fp": "41b0a19ddb23",
-   "last": "2026-12-13",
+   "last": "2026-12-15",
    "status": "Published",
    "title": "Request for Proposal for Development of AI Based Markaz CRM for IT Industry"
   },
   "epms:TS0000081365E": {
-   "deadline": "2026-12-14T11:00",
+   "deadline": "2026-12-24T11:00",
    "first": "2026-11-30",
-   "fp": "b620c85ff4a8",
-   "last": "2026-12-13",
-   "status": "Published",
+   "fp": "6469ffd80566",
+   "last": "2026-12-15",
+   "status": "Published Corrigendum",
    "title": "Re-Tender for Digital Transformation and Integrated Enterprise Resource Planning (ERP) System in Pakistan Civil Aviation Authority (PCAA)"
   },
   "epms:TS0000081425E": {
@@ -268,7 +268,7 @@
    "deadline": "2026-12-16T11:30",
    "first": "2026-12-03",
    "fp": "936a3241c11e",
-   "last": "2026-12-13",
+   "last": "2026-12-15",
    "status": "Published Corrigendum",
    "title": "Planning, digitization, preparation, development, testing and handover of interactive virtual tours of prominent museums of Pakistan"
   },
@@ -276,7 +276,7 @@
    "deadline": "2026-12-24T11:00",
    "first": "2026-12-05",
    "fp": "fbcf4264015a",
-   "last": "2026-12-13",
+   "last": "2026-12-15",
    "status": "Published Corrigendum",
    "title": "Replacement of Voice Core Network with Cloud based solution as Active/Standby Nodes at Islamabad and Karachi"
   },
@@ -284,9 +284,17 @@
    "deadline": "2026-12-22T11:00",
    "first": "2026-12-09",
    "fp": "fb0123611410",
-   "last": "2026-12-13",
+   "last": "2026-12-15",
    "status": "Published",
    "title": "1. Replacement of Roof and special repair to Station Building Eminabad on SDR-LLM Section 2. Special repair to Station Building Sadhoke Railway station on SDR-LLM Section."
+  },
+  "epms:TS0000082554E": {
+   "deadline": "2026-12-29T11:00",
+   "first": "2026-12-15",
+   "fp": "2b57f20e1408",
+   "last": "2026-12-15",
+   "status": "Published",
+   "title": "Hiring of Consulting Firm for Comprehensive Operational Review and Formulation of a Strategic Digital Transformation Plan for CDNS"
   },
   "epms_awards:EVL00000004120": {
    "deadline": "",
@@ -516,9 +524,17 @@
    "deadline": "",
    "first": "2026-12-09",
    "fp": "308e4e53f48d",
-   "last": "2026-12-13",
+   "last": "2026-12-15",
    "status": "",
    "title": "SEO Services for PMD Web Portal (weather.gov.pk)"
+  },
+  "epms_awards:EVL00000006037": {
+   "deadline": "",
+   "first": "2026-12-15",
+   "fp": "21484e4d64ab",
+   "last": "2026-12-15",
+   "status": "",
+   "title": "ACs & Networking Equipment for AI Computer Lab (MG-03), Shared Block, IIUI"
   },
   "epms_awards:PCN-3904322272": {
    "deadline": "",
@@ -556,7 +572,7 @@
    "deadline": "",
    "first": "2026-10-20",
    "fp": "d930550405b2",
-   "last": "2026-12-13",
+   "last": "2026-12-15",
    "status": "",
    "title": "TORs - Junior Associate HR Data Analytics"
   },
@@ -564,7 +580,7 @@
    "deadline": "",
    "first": "2026-10-21",
    "fp": "20b06d0ef4d5",
-   "last": "2026-12-13",
+   "last": "2026-12-15",
    "status": "",
    "title": "Extension ERP End2 End Turnkey"
   },
@@ -572,7 +588,7 @@
    "deadline": "",
    "first": "2026-10-21",
    "fp": "56ae01358a2e",
-   "last": "2026-12-13",
+   "last": "2026-12-15",
    "status": "",
    "title": "Re Firms AI Driven Trg Grad Mphil Phd Csit"
   },
@@ -580,7 +596,7 @@
    "deadline": "",
    "first": "2026-10-21",
    "fp": "a1240c8002b4",
-   "last": "2026-12-13",
+   "last": "2026-12-15",
    "status": "",
    "title": "Final Evaluationreportof IT Consultancy Firm"
   },
@@ -700,7 +716,7 @@
    "deadline": "2026-12-17",
    "first": "2026-11-24",
    "fp": "32d6f9b65f88",
-   "last": "2026-12-13",
+   "last": "2026-12-15",
    "status": "Published",
    "title": "Hiring of Firm for Communication for Advocacy & Demand Creation (IPF-Activity # 4.1 & 4.3) Development / Digitalization of IEC Material on PHC Covering UHC Communication & its dissemination through Social & Electronic Media - and for SHCC on awareness"
   },
@@ -724,7 +740,7 @@
    "deadline": "",
    "first": "2026-12-09",
    "fp": "5be40ceba53b",
-   "last": "2026-12-13",
+   "last": "2026-12-15",
    "status": "Published",
    "title": "Selection of firm for establishing Livestock dashboards (ICT centers) aligned with all field offices."
   }
