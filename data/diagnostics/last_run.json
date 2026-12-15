@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-15T00:22+05:00",
+ "run_at": "2026-12-16T04:12+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -8,33 +8,33 @@
    "relevant": 2,
    "sample_titles": [
     "Consultancy Services for Conducting Customer Satisfaction Surveys for KW&SC",
-    "Contract Manager - Lot 3 (K-IV Augmentation Works)",
-    "Contract Manager - Lot 2 (K-IV Augmentation Works)",
-    "Hiring of Consultant Firm to Develop Early Childhood Care (ECE) Policy"
+    "Hiring of Non-Consulting Firm for Survey and feedback on Women's Mobility and the Climate Implicatio",
+    "Procurement of I.T. Equipment for PIU-PCAP",
+    "Dispersal Structure at Qaisar Wah at Talli River"
    ]
   },
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2046,
-   "relevant": 6,
+   "fetched": 2118,
+   "relevant": 11,
    "sample_titles": [
-    "Avn & Engrs",
-    "Avn, Engrs, GS&C, Med, Med Disposable Kit Items",
-    "TRANSFORMER VARNISH, PAINT, RANGE 220-230 F",
-    "CIRCUIT BREAKER"
+    "REMOTE MONITORING ELECTRONIC KIT (GSM BASED)",
+    "invitataion to tender",
+    "Indigenous Development of Non-Critical Aviation Spares (Batch-V) Spares-30 (Qty 2 x Each=60)",
+    "ELECTRONIC CONTROL KIT FOR AIR COOL T/R UNIT"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 105,
+   "fetched": 100,
    "relevant": 0,
    "sample_titles": [
-    "Hiring of Consulting Firm to Conduct Institutional Performance Evaluation of NDRMF (2016-2...",
-    "Tender - Hiring of a Consultancy Firm for Design and Construction Supervision Services for...",
-    "RFP FOR THIRD-PARTY REVIEW FOR TRANSFORMATION OF THE MINISTRY OF FEDERAL EDUCATION AND PRO...",
-    "Hiring of suitable firm for rendering Shariah Consultancy Services for CDNS, Islamabad"
+    "Appointment of External Auditors for the Statutory Audit of PPMC for FY 2026-27",
+    "Hiring of Consultancy Services to Update/Develop SMEDA’s Prefeasibility Studies",
+    "Hiring of Individual Consultant (Procurement Officer) for Project Coordination Unit (PCU),...",
+    "T-4282/26/ABZ HIRING SERVICES OF A CONSULTANCY FIRM TO CONDUCT COMPENSATION AND BENEFITS S..."
    ]
   },
   "epads_kp": {
@@ -47,13 +47,13 @@
   "epms_awards": {
    "status": "ok",
    "message": "",
-   "fetched": 496,
+   "fetched": 495,
    "relevant": 2,
    "sample_titles": [
+    "National Assembly of Pakistan REPAIR AND MAINTENANCE OF OFFICIAL VEHICLES & MOTORCYCLES UNDER RULE 1",
+    "Pakistan Security Printing Corporaion (PSPC) LP/T-4190(B)/26/AA PROCUREMENT OF YELLOW PRINTING PAPER",
     "Pakistan Security Printing Corporaion (PSPC) FINANCIAL SUBMISSION OF PRE-QUALIFIED BIDDERS FOR TESTI",
-    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 2X2 DUCT LINE WITH MANHOLES, ROAD/GAT",
-    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 2X2 DUCT LINE (I) POWER CONNECTION TO",
-    "Pakistan Security Printing Corporaion (PSPC) T-4235/26/ABZ HIRING SERVICES FOR RENTAL CHILLER WITH A"
+    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 2X2 DUCT LINE WITH MANHOLES, ROAD/GAT"
    ]
   },
   "punjab_eproc": {
@@ -90,10 +90,10 @@
    "fetched": 60,
    "relevant": 0,
    "sample_titles": [
-    "CONSTRUCTION /WIDENING AND METALLING OF ROAD GBA-7 SKARDU",
-    "Construction of Track Frano Junction.",
-    "Installation & upgradation of transformers",
-    "Cut trees/timbers Poplar at 18 MW Nalter Gilgit"
+    "Feasibility Study and detail consultancy for const. of RCC Bridge at Old Gultari . (Const. of RCC Br",
+    "Const. Of Shingle road Halqa-III Skardu Ph-lI (Portion-I) 1. Metalling work. 2. Const. link road at ",
+    "Cosnt. Of Shingle road Halqa-III Skardu Ph-II. (Portion-II) Const. of left over road Dolong Dolong H",
+    "Cosnt. Of Shingle road Halqa-III Skardu Ph-II (Portion-III) Imp/widening of link road at Gole (main "
    ]
   },
   "ajk_ppra": {
@@ -102,10 +102,10 @@
    "fetched": 50,
    "relevant": 1,
    "sample_titles": [
-    "Establishment of Cardiac Catheterization Laboratory (Cat Lab) with DHQ Hospital Kotli",
-    "AJ&K One-Integrated DIgital Citizen-Centric Platform",
-    "Procurement of Stationery",
-    "Tender for Services"
+    "Tender for Services/Goods",
+    "Procurement of Stationery & Printing of Examination Material",
+    "Establishment of Cardiac Catheterization Laboratory (Cath Lab) with DHW Hospital Bhimber",
+    "Procurement of Stationery & Printing of Examination Material (Elementary Education Board Jhelum Vall"
    ]
   },
   "ted": {
@@ -150,13 +150,13 @@
   "fbr": {
    "status": "ok",
    "message": "",
-   "fetched": 2190,
+   "fetched": 2193,
    "relevant": 1,
    "sample_titles": [
-    "Tender Notice No. 01/2026-27 for Procurement of Office/Computer Stationery and Uniforms at Regional ",
-    "REQUEST FOR PROPOSAL for Operations and Maintenance Services of Gantry-Type Fixed Container Scanners",
+    "Invitation to Bid/Proposal from Eligible State-Owned Entity:Provision of End-to-End Unique Identific",
     "Standard Bidding Document",
-    "Invitation to Bid/Proposal from Eligible State-Owned Entity:Provision of End-to-End Unique Identific"
+    "Minutes of the Pre-bid Meeting",
+    "Corrigendum No. 1"
    ]
   },
   "news": {
