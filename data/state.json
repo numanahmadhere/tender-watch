@@ -32,6 +32,14 @@
    "status": "Published",
    "title": "Renovation and Up gradation of 2nd Floor MIS Directorate with Providing and Fixing of Furn..."
   },
+  "epads_federal:federal-234792": {
+   "deadline": "2026-12-31T11:30",
+   "first": "2026-12-16",
+   "fp": "5a2d683bec53",
+   "last": "2026-12-16",
+   "status": "Published",
+   "title": "Research, Development and Delivery of Cybersecurity Software Solutions"
+  },
   "epms:TS0000014215E": {
    "deadline": "2026-10-26T12:00",
    "first": "2026-10-20",
@@ -336,6 +344,22 @@
    "status": "Published",
    "title": "Enhancement of IGIS ERP for Takaful Module"
   },
+  "epms:TS0000082734E": {
+   "deadline": "2026-12-29T11:00",
+   "first": "2026-12-16",
+   "fp": "fa1d78ce6fae",
+   "last": "2026-12-16",
+   "status": "Published",
+   "title": "Retender-Renewal of Support and License Subscription for Web Application Firewall (WAF)"
+  },
+  "epms:TS0000082779E": {
+   "deadline": "2026-12-26T11:30",
+   "first": "2026-12-16",
+   "fp": "8c4325945f8d",
+   "last": "2026-12-16",
+   "status": "Published",
+   "title": "Research, Development and Delivery of Cybersecurity Software Solutions"
+  },
   "epms_awards:EVL00000004120": {
    "deadline": "",
    "first": "2026-10-20",
@@ -575,6 +599,22 @@
    "last": "2026-12-16",
    "status": "",
    "title": "ACs & Networking Equipment for AI Computer Lab (MG-03), Shared Block, IIUI"
+  },
+  "epms_awards:EVL00000006105": {
+   "deadline": "",
+   "first": "2026-12-16",
+   "fp": "d4d1aee1ee34",
+   "last": "2026-12-16",
+   "status": "",
+   "title": "Design, Supply, Installation, Testing and Commissioning of New 132 kV GIS (Gas-Insulated Substation) grid station with One (01) 40 MVA power transformers, along with the associated 132 kV feeding transmission line at River Bund."
+  },
+  "epms_awards:EVL00000006113": {
+   "deadline": "",
+   "first": "2026-12-16",
+   "fp": "11aee8088393",
+   "last": "2026-12-16",
+   "status": "",
+   "title": "RENEWAL OF SUPPORT AND SERVICES FOR VPN NEXT GENERATION FIREWALL AND DMZ WEB APPLICATION FIREWALL (WAF) SOLUTIONS AT NBP INTERNET SEGMENT"
   },
   "epms_awards:PCN-3904322272": {
    "deadline": "",

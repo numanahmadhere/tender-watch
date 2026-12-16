@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-16T04:12+05:00",
+ "run_at": "2026-12-16T19:27+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -7,34 +7,34 @@
    "fetched": 300,
    "relevant": 2,
    "sample_titles": [
+    "Hiring of Third-Party Verification Firm for Trigger 1 (Equity): Financial phasing model for more equ",
+    "Procurement of Photocopying and Scanning Services for Project Closure",
     "Consultancy Services for Conducting Customer Satisfaction Surveys for KW&SC",
-    "Hiring of Non-Consulting Firm for Survey and feedback on Women's Mobility and the Climate Implicatio",
-    "Procurement of I.T. Equipment for PIU-PCAP",
-    "Dispersal Structure at Qaisar Wah at Talli River"
+    "Hiring of Non-Consulting Firm for Survey and feedback on Women's Mobility and the Climate Implicatio"
    ]
   },
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2118,
-   "relevant": 11,
+   "fetched": 2207,
+   "relevant": 13,
    "sample_titles": [
-    "REMOTE MONITORING ELECTRONIC KIT (GSM BASED)",
-    "invitataion to tender",
-    "Indigenous Development of Non-Critical Aviation Spares (Batch-V) Spares-30 (Qty 2 x Each=60)",
-    "ELECTRONIC CONTROL KIT FOR AIR COOL T/R UNIT"
+    "GSM MODULE, MICROCONTROLLER CHIP, LIQUID CRISTAL DISPLAY",
+    "PROCUREMENT OF HEAT RESISTANT MATERIAL FOR ANNEALING FURNACES",
+    "PROCUREMENT OF MISC. FURNACE LINING INSULATION MATERIAL",
+    "BALLOON TARGET"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 100,
-   "relevant": 0,
+   "fetched": 105,
+   "relevant": 1,
    "sample_titles": [
-    "Appointment of External Auditors for the Statutory Audit of PPMC for FY 2026-27",
     "Hiring of Consultancy Services to Update/Develop SMEDA’s Prefeasibility Studies",
     "Hiring of Individual Consultant (Procurement Officer) for Project Coordination Unit (PCU),...",
-    "T-4282/26/ABZ HIRING SERVICES OF A CONSULTANCY FIRM TO CONDUCT COMPENSATION AND BENEFITS S..."
+    "T-4282/26/ABZ HIRING SERVICES OF A CONSULTANCY FIRM TO CONDUCT COMPENSATION AND BENEFITS S...",
+    "Hiring of Consultancy Services for Pre-Feasibility Study for Establishment of an Institute..."
    ]
   },
   "epads_kp": {
@@ -48,12 +48,12 @@
    "status": "ok",
    "message": "",
    "fetched": 495,
-   "relevant": 2,
+   "relevant": 4,
    "sample_titles": [
+    "Ministry of National Health Services, Regulation & Coordination Repair /maintenance and Purchase of ",
     "National Assembly of Pakistan REPAIR AND MAINTENANCE OF OFFICIAL VEHICLES & MOTORCYCLES UNDER RULE 1",
     "Pakistan Security Printing Corporaion (PSPC) LP/T-4190(B)/26/AA PROCUREMENT OF YELLOW PRINTING PAPER",
-    "Pakistan Security Printing Corporaion (PSPC) FINANCIAL SUBMISSION OF PRE-QUALIFIED BIDDERS FOR TESTI",
-    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 2X2 DUCT LINE WITH MANHOLES, ROAD/GAT"
+    "Pakistan Security Printing Corporaion (PSPC) FINANCIAL SUBMISSION OF PRE-QUALIFIED BIDDERS FOR TESTI"
    ]
   },
   "punjab_eproc": {
@@ -90,10 +90,10 @@
    "fetched": 60,
    "relevant": 0,
    "sample_titles": [
-    "Feasibility Study and detail consultancy for const. of RCC Bridge at Old Gultari . (Const. of RCC Br",
-    "Const. Of Shingle road Halqa-III Skardu Ph-lI (Portion-I) 1. Metalling work. 2. Const. link road at ",
-    "Cosnt. Of Shingle road Halqa-III Skardu Ph-II. (Portion-II) Const. of left over road Dolong Dolong H",
-    "Cosnt. Of Shingle road Halqa-III Skardu Ph-II (Portion-III) Imp/widening of link road at Gole (main "
+    "Construction of 01 KM link road at Dadimal Balakote Ghamadass and Shayar (Remaining work)",
+    "Providing and fiving of water supply accessories lo Functional water tank at sharote usman abad hasi",
+    "Supply of M-Oil and Lubricants for NATCO Buses, Trucks, Coasters, Vans and Official Vehicles at Gilg",
+    "Rehahalitation of uppet Complex at Jutial Gilgit"
    ]
   },
   "ajk_ppra": {
@@ -102,10 +102,10 @@
    "fetched": 50,
    "relevant": 1,
    "sample_titles": [
+    "Replacement & Augmentation of Existing Water Supply System (PHE) (3)",
+    "Supply of Answer Sheets",
     "Tender for Services/Goods",
-    "Procurement of Stationery & Printing of Examination Material",
-    "Establishment of Cardiac Catheterization Laboratory (Cath Lab) with DHW Hospital Bhimber",
-    "Procurement of Stationery & Printing of Examination Material (Elementary Education Board Jhelum Vall"
+    "Procurement of Stationery & Printing of Examination Material"
    ]
   },
   "ted": {
@@ -162,10 +162,13 @@
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 1,
+   "fetched": 4,
    "relevant": 0,
    "sample_titles": [
-    "Households in Sindh hit by soaring flour prices"
+    "National Coordination and Management Council takes up legal hurdles to cheaper coal imports",
+    "Households in Sindh hit by soaring flour prices",
+    "ECC approves Rs10bn additional funding for law and order",
+    "Aurangzeb chairs SME financing review"
    ]
   },
   "moitt": {
