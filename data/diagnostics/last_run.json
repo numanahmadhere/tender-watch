@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-16T19:27+05:00",
+ "run_at": "2026-12-17T14:55+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -16,25 +16,25 @@
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2207,
+   "fetched": 2254,
    "relevant": 13,
    "sample_titles": [
-    "GSM MODULE, MICROCONTROLLER CHIP, LIQUID CRISTAL DISPLAY",
-    "PROCUREMENT OF HEAT RESISTANT MATERIAL FOR ANNEALING FURNACES",
-    "PROCUREMENT OF MISC. FURNACE LINING INSULATION MATERIAL",
-    "BALLOON TARGET"
+    "Publication notice of tender - GE(A)1 Okara",
+    "BAKELITE SHEET, PACKING & BASES SHEET, KLINGERITE SHEET & DOUBLE COTTON COVERED COPPER WIRE",
+    "Stitching Of Shirt And Trouser Dress No.4 General Service Digital Camouflage 60% Cotton 40% Polyeste",
+    "PROCUREMENT OF BATTERY CAR 8 TON x 8M"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 105,
+   "fetched": 107,
    "relevant": 1,
    "sample_titles": [
-    "Hiring of Consultancy Services to Update/Develop SMEDA’s Prefeasibility Studies",
-    "Hiring of Individual Consultant (Procurement Officer) for Project Coordination Unit (PCU),...",
     "T-4282/26/ABZ HIRING SERVICES OF A CONSULTANCY FIRM TO CONDUCT COMPENSATION AND BENEFITS S...",
-    "Hiring of Consultancy Services for Pre-Feasibility Study for Establishment of an Institute..."
+    "Hiring of Consultancy Services for Pre-Feasibility Study for Establishment of an Institute...",
+    "HIRING OF CONSULTANCY SERVICES FOR VERIFICATION, TAGGING AND REVALUATION OF SEPCO ASSETS A...",
+    "CONSULTANCY SERVICES FOR INTEGRATED NATIONAL URBAN REGENERATION IN ISLAMABAD AND OTHER MAJ..."
    ]
   },
   "epads_kp": {
@@ -50,10 +50,10 @@
    "fetched": 495,
    "relevant": 4,
    "sample_titles": [
+    "Ministry of Maritime Affairs Procurement of Stationery, Janitorial and General Items. DHARAMB CONSTR",
+    "Ministry of Maritime Affairs Procurement of Stationery, Janitorial and General Items. Zabaad Constru",
     "Ministry of National Health Services, Regulation & Coordination Repair /maintenance and Purchase of ",
-    "National Assembly of Pakistan REPAIR AND MAINTENANCE OF OFFICIAL VEHICLES & MOTORCYCLES UNDER RULE 1",
-    "Pakistan Security Printing Corporaion (PSPC) LP/T-4190(B)/26/AA PROCUREMENT OF YELLOW PRINTING PAPER",
-    "Pakistan Security Printing Corporaion (PSPC) FINANCIAL SUBMISSION OF PRE-QUALIFIED BIDDERS FOR TESTI"
+    "National Assembly of Pakistan REPAIR AND MAINTENANCE OF OFFICIAL VEHICLES & MOTORCYCLES UNDER RULE 1"
    ]
   },
   "punjab_eproc": {
@@ -85,28 +85,18 @@
    "sample_titles": []
   },
   "gb_ppra": {
-   "status": "ok",
-   "message": "",
-   "fetched": 60,
+   "status": "error",
+   "message": "network: ConnectionError",
+   "fetched": 0,
    "relevant": 0,
-   "sample_titles": [
-    "Construction of 01 KM link road at Dadimal Balakote Ghamadass and Shayar (Remaining work)",
-    "Providing and fiving of water supply accessories lo Functional water tank at sharote usman abad hasi",
-    "Supply of M-Oil and Lubricants for NATCO Buses, Trucks, Coasters, Vans and Official Vehicles at Gilg",
-    "Rehahalitation of uppet Complex at Jutial Gilgit"
-   ]
+   "sample_titles": []
   },
   "ajk_ppra": {
-   "status": "ok",
-   "message": "",
-   "fetched": 50,
-   "relevant": 1,
-   "sample_titles": [
-    "Replacement & Augmentation of Existing Water Supply System (PHE) (3)",
-    "Supply of Answer Sheets",
-    "Tender for Services/Goods",
-    "Procurement of Stationery & Printing of Examination Material"
-   ]
+   "status": "error",
+   "message": "network: ConnectionError",
+   "fetched": 0,
+   "relevant": 0,
+   "sample_titles": []
   },
   "ted": {
    "status": "ok",
@@ -162,12 +152,11 @@
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 4,
+   "fetched": 3,
    "relevant": 0,
    "sample_titles": [
+    "ADB signs $45m package to facilitate financial inclusion for women in Pakistan",
     "National Coordination and Management Council takes up legal hurdles to cheaper coal imports",
-    "Households in Sindh hit by soaring flour prices",
-    "ECC approves Rs10bn additional funding for law and order",
     "Aurangzeb chairs SME financing review"
    ]
   },
