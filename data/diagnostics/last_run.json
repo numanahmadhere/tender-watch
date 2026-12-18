@@ -1,40 +1,40 @@
 {
- "run_at": "2026-12-17T14:55+05:00",
+ "run_at": "2026-12-18T14:40+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
    "message": "",
    "fetched": 300,
-   "relevant": 2,
+   "relevant": 1,
    "sample_titles": [
-    "Hiring of Third-Party Verification Firm for Trigger 1 (Equity): Financial phasing model for more equ",
+    "Procurement of Audio-Visual Equipment, Conferencing Systems, and SMD Displays",
     "Procurement of Photocopying and Scanning Services for Project Closure",
     "Consultancy Services for Conducting Customer Satisfaction Surveys for KW&SC",
-    "Hiring of Non-Consulting Firm for Survey and feedback on Women's Mobility and the Climate Implicatio"
+    "Dispersal Structure at Qaisar Wah at Talli River"
    ]
   },
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2254,
-   "relevant": 13,
+   "fetched": 2250,
+   "relevant": 14,
    "sample_titles": [
-    "Publication notice of tender - GE(A)1 Okara",
-    "BAKELITE SHEET, PACKING & BASES SHEET, KLINGERITE SHEET & DOUBLE COTTON COVERED COPPER WIRE",
-    "Stitching Of Shirt And Trouser Dress No.4 General Service Digital Camouflage 60% Cotton 40% Polyeste",
-    "PROCUREMENT OF BATTERY CAR 8 TON x 8M"
+    "TYRES",
+    "Procurement of Comp. Bearing Set of Steam Turbine, Turbochargers of Gas Genset & Spares for Turbine",
+    "BOT TENDER for HMIS Software Development/Implementation /exiting Data Center / hardware & Network in",
+    "Procurement of transport & vehicles spares"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 107,
+   "fetched": 100,
    "relevant": 1,
    "sample_titles": [
-    "T-4282/26/ABZ HIRING SERVICES OF A CONSULTANCY FIRM TO CONDUCT COMPENSATION AND BENEFITS S...",
     "Hiring of Consultancy Services for Pre-Feasibility Study for Establishment of an Institute...",
     "HIRING OF CONSULTANCY SERVICES FOR VERIFICATION, TAGGING AND REVALUATION OF SEPCO ASSETS A...",
-    "CONSULTANCY SERVICES FOR INTEGRATED NATIONAL URBAN REGENERATION IN ISLAMABAD AND OTHER MAJ..."
+    "CONSULTANCY SERVICES FOR INTEGRATED NATIONAL URBAN REGENERATION IN ISLAMABAD AND OTHER MAJ...",
+    "Provision of Medicine on Daily Basis"
    ]
   },
   "epads_kp": {
@@ -47,13 +47,13 @@
   "epms_awards": {
    "status": "ok",
    "message": "",
-   "fetched": 495,
+   "fetched": 496,
    "relevant": 4,
    "sample_titles": [
-    "Ministry of Maritime Affairs Procurement of Stationery, Janitorial and General Items. DHARAMB CONSTR",
-    "Ministry of Maritime Affairs Procurement of Stationery, Janitorial and General Items. Zabaad Constru",
-    "Ministry of National Health Services, Regulation & Coordination Repair /maintenance and Purchase of ",
-    "National Assembly of Pakistan REPAIR AND MAINTENANCE OF OFFICIAL VEHICLES & MOTORCYCLES UNDER RULE 1"
+    "Ministry of Maritime Affairs Procurement of Chemicals for 1.2mgd Rod Plant ,Gwadar Port Authority Za",
+    "Ministry of Finance Replacement of Existing Doors with Fire Rated Doors at BPAS / BDS UPS Rooms at S",
+    "Ministry of Finance External Paint of Annexe Building at SBP BSC (Bank) Peshawar M/S Mian Engineerin",
+    "Ministry of Maritime Affairs Procurement of Stationery, Janitorial and General Items. DHARAMB CONSTR"
    ]
   },
   "punjab_eproc": {
@@ -72,7 +72,7 @@
   },
   "sindh_ppms": {
    "status": "error",
-   "message": "network: SSLError",
+   "message": "network: ConnectionError",
    "fetched": 0,
    "relevant": 0,
    "sample_titles": []
@@ -85,18 +85,28 @@
    "sample_titles": []
   },
   "gb_ppra": {
-   "status": "error",
-   "message": "network: ConnectionError",
-   "fetched": 0,
+   "status": "ok",
+   "message": "",
+   "fetched": 60,
    "relevant": 0,
-   "sample_titles": []
+   "sample_titles": [
+    "Repair of Vehicles and Motorcycles",
+    "Auction of unserviceable stores, machinery/equipment and vehicles (in shape of scrape) available at ",
+    "\"Construction of Wheat Storage Facility in I-11 Islamabad\"",
+    "S/O Heavy Duty Black & White Laserjet Printer, minimum 60 ppm (A4), 1200 x 1200 dpi, monthly duty cy"
+   ]
   },
   "ajk_ppra": {
-   "status": "error",
-   "message": "network: ConnectionError",
-   "fetched": 0,
-   "relevant": 0,
-   "sample_titles": []
+   "status": "ok",
+   "message": "",
+   "fetched": 50,
+   "relevant": 1,
+   "sample_titles": [
+    "Hiring of Services for Infrastructure Works/ Operation & Maintenance",
+    "Rehabilitation/ Maintenance/ Protection Works of District Haveli 4.8 MW Battar Hydro Power Station",
+    "Rehabilitation/ Maintenance/ Protection Works of District Bagh Hydro Power Stations 3.2 MW Rahra, 3.",
+    "Establishment of Cardiac Catheterization Laboratory (Cath Lab) with SKBZ CMH"
+   ]
   },
   "ted": {
    "status": "ok",
@@ -140,7 +150,7 @@
   "fbr": {
    "status": "ok",
    "message": "",
-   "fetched": 2193,
+   "fetched": 2195,
    "relevant": 1,
    "sample_titles": [
     "Invitation to Bid/Proposal from Eligible State-Owned Entity:Provision of End-to-End Unique Identific",
@@ -155,8 +165,8 @@
    "fetched": 3,
    "relevant": 0,
    "sample_titles": [
+    "Orthopedic Research Grants Awarded to Three Winners",
     "ADB signs $45m package to facilitate financial inclusion for women in Pakistan",
-    "National Coordination and Management Council takes up legal hurdles to cheaper coal imports",
     "Aurangzeb chairs SME financing review"
    ]
   },
@@ -170,7 +180,7 @@
   "navttc": {
    "status": "ok",
    "message": "",
-   "fetched": 97,
+   "fetched": 98,
    "relevant": 3,
    "sample_titles": [
     "About Vision, mission & mandate",
