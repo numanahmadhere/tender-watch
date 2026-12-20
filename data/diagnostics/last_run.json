@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-19T14:16+05:00",
+ "run_at": "2026-12-20T14:26+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2253,
+   "fetched": 2191,
    "relevant": 14,
    "sample_titles": [
-    "DEVELOPMENT OF PARK AND MULTIPERPURPOSE SPORTS GROUND AT BANI GALA, ISLAMABAD",
-    "DEVELOPMENT OF PARK AT BANI GALA ISLAMABAD",
-    "EP-73 Safe loading, Unloading, Carriage, Transportation, Assembling, Excavation, Erection, Complete ",
-    "EP-74 Safe loading, Unloading, Carriage, Transportation, Assembling, Excavation, Erection, Complete "
+    "Supply of Hydraulic Hoist for PSO Retail Outlets at Central Store KTB.",
+    "Provision of Financial Audit Services for the Pakistan Accelerated Vehicle Electrification (PAVE) Pr",
+    "NCB-271 Procurement ,Supply, Erection, Stringing ,EMMP,Testing &Commissioning of 132kV D/C T/L Feed ",
+    "TENDER FOR ENGAGEMENT OF CONSULTANCY FIRM AGAINST CONSULTANCY SERVICES FOR CONSTRUCTION OF PARKING P"
    ]
   },
   "epads_federal": {
@@ -152,24 +152,21 @@
   "fbr": {
    "status": "ok",
    "message": "",
-   "fetched": 2195,
+   "fetched": 2197,
    "relevant": 1,
    "sample_titles": [
-    "Invitation to Bid/Proposal from Eligible State-Owned Entity:Provision of End-to-End Unique Identific",
+    "Request for Bids for Procurement of Microsoft Dynamics 365 Customs Relationship Management (CRM) Sys",
     "Standard Bidding Document",
-    "Minutes of the Pre-bid Meeting",
-    "Corrigendum No. 1"
+    "Invitation to Bid/Proposal from Eligible State-Owned Entity:Provision of End-to-End Unique Identific",
+    "Standard Bidding Document"
    ]
   },
   "news": {
-   "status": "ok",
-   "message": "",
-   "fetched": 2,
+   "status": "experimental",
+   "message": "no records parsed yet; run in discover mode and share the snapshot",
+   "fetched": 0,
    "relevant": 0,
-   "sample_titles": [
-    "UNICEF warns clinic closures threaten Afghan children’s lives",
-    "ADB signs $45m package to facilitate financial inclusion for women in Pakistan"
-   ]
+   "sample_titles": []
   },
   "moitt": {
    "status": "error",
