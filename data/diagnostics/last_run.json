@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-20T14:26+05:00",
+ "run_at": "2026-12-21T15:39+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -16,25 +16,25 @@
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2191,
-   "relevant": 14,
+   "fetched": 2115,
+   "relevant": 15,
    "sample_titles": [
-    "Supply of Hydraulic Hoist for PSO Retail Outlets at Central Store KTB.",
-    "Provision of Financial Audit Services for the Pakistan Accelerated Vehicle Electrification (PAVE) Pr",
-    "NCB-271 Procurement ,Supply, Erection, Stringing ,EMMP,Testing &Commissioning of 132kV D/C T/L Feed ",
-    "TENDER FOR ENGAGEMENT OF CONSULTANCY FIRM AGAINST CONSULTANCY SERVICES FOR CONSTRUCTION OF PARKING P"
+    "Avn & Engrs",
+    "Engrs, Sig, GS&C, Med, Med Disposable Items & Med Lab Kit & Implant",
+    "PROCUREMENT OF ROD NAVAL BRASS RD",
+    "Directorate of Procurement (Air)"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 100,
-   "relevant": 1,
+   "fetched": 102,
+   "relevant": 2,
    "sample_titles": [
-    "Hiring of Consultancy Services for Pre-Feasibility Study for Establishment of an Institute...",
-    "HIRING OF CONSULTANCY SERVICES FOR VERIFICATION, TAGGING AND REVALUATION OF SEPCO ASSETS A...",
-    "CONSULTANCY SERVICES FOR INTEGRATED NATIONAL URBAN REGENERATION IN ISLAMABAD AND OTHER MAJ...",
-    "Provision of Medicine on Daily Basis"
+    "Provision of Medicine on Daily Basis",
+    "Hiring Firm for Tax Consultancy Services",
+    "Tender for Hiring of Services of “CHARTERED ACCOUNTANNCY FIRM” FOR Comprehensive Fin...",
+    "Hiring of a Consulting Firm for HR Assessment, Workforce Skills Mapping and Gap Analysis"
    ]
   },
   "epads_kp": {
@@ -72,7 +72,7 @@
   },
   "sindh_ppms": {
    "status": "error",
-   "message": "network: SSLError",
+   "message": "network: ConnectionError",
    "fetched": 0,
    "relevant": 0,
    "sample_titles": []
@@ -91,9 +91,9 @@
    "relevant": 0,
    "sample_titles": [
     "Preparation of Master Plan for Gilgit Division, including Review and Updation of the Existing Master",
-    "Repair of Vehicles and Motorcycles",
-    "Auction of unserviceable stores, machinery/equipment and vehicles (in shape of scrape) available at ",
-    "\"Construction of Wheat Storage Facility in I-11 Islamabad\""
+    "Construction of DFO Working Plan House Sonikot Gilgit.",
+    "Upgradation of BPS Ghasing into MS",
+    "Upgradation of BHS Harpo to HSS Roundu"
    ]
   },
   "ajk_ppra": {
@@ -162,11 +162,13 @@
    ]
   },
   "news": {
-   "status": "experimental",
-   "message": "no records parsed yet; run in discover mode and share the snapshot",
-   "fetched": 0,
-   "relevant": 0,
-   "sample_titles": []
+   "status": "ok",
+   "message": "",
+   "fetched": 1,
+   "relevant": 1,
+   "sample_titles": [
+    "Pakistani-founded fintech firm Codebase Technologies secures $5mn financing from UAE's Shorooq"
+   ]
   },
   "moitt": {
    "status": "error",
@@ -176,16 +178,11 @@
    "sample_titles": []
   },
   "navttc": {
-   "status": "ok",
-   "message": "",
-   "fetched": 98,
-   "relevant": 3,
-   "sample_titles": [
-    "About Vision, mission & mandate",
-    "TVET Sector Ecosystem overview",
-    "Accreditation & Certification Accreditation, Certification & International Collaboration",
-    "Admin & Finance Wing Administration & Finance"
-   ]
+   "status": "experimental",
+   "message": "no records parsed yet; run in discover mode and share the snapshot",
+   "fetched": 0,
+   "relevant": 0,
+   "sample_titles": []
   }
  }
 }
