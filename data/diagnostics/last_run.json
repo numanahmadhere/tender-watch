@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-21T15:39+05:00",
+ "run_at": "2026-12-22T15:18+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -16,25 +16,25 @@
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2115,
-   "relevant": 15,
+   "fetched": 2168,
+   "relevant": 17,
    "sample_titles": [
-    "Avn & Engrs",
-    "Engrs, Sig, GS&C, Med, Med Disposable Items & Med Lab Kit & Implant",
-    "PROCUREMENT OF ROD NAVAL BRASS RD",
-    "Directorate of Procurement (Air)"
+    "ICE & CONT/IT/26-27/16",
+    "Consolidate Tender Notice No. 18/26 to 57/26",
+    "REQUEST FOR PROPOSAL FOR CONSULTANCY SERVICES ARCHITECTURAL DESIGN WITH SMEP SERVICES AND DETAILED S",
+    "Procurement of Plastic Raw Materials"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 102,
-   "relevant": 2,
+   "fetched": 114,
+   "relevant": 1,
    "sample_titles": [
     "Provision of Medicine on Daily Basis",
-    "Hiring Firm for Tax Consultancy Services",
     "Tender for Hiring of Services of “CHARTERED ACCOUNTANNCY FIRM” FOR Comprehensive Fin...",
-    "Hiring of a Consulting Firm for HR Assessment, Workforce Skills Mapping and Gap Analysis"
+    "Hiring Firm for Tax Consultancy Services",
+    "HIRING OF CONSULTANCY SERVICES FOR PREPARATION OF FEASIBILITY STUDY DETAILED ENGINEERING D..."
    ]
   },
   "epads_kp": {
@@ -47,13 +47,13 @@
   "epms_awards": {
    "status": "ok",
    "message": "",
-   "fetched": 497,
+   "fetched": 498,
    "relevant": 4,
    "sample_titles": [
+    "Sui Northern Gas Pipelines Limited (SNGPL) Lead Acid Batteries & Tyres M/s. Omer Trading Corporation",
     "Ministry of Maritime Affairs Procurement of Chemicals for 1.2mgd Rod Plant ,Gwadar Port Authority Za",
     "Ministry of Finance Replacement of Existing Doors with Fire Rated Doors at BPAS / BDS UPS Rooms at S",
-    "Ministry of Finance External Paint of Annexe Building at SBP BSC (Bank) Peshawar M/S Mian Engineerin",
-    "Ministry of Maritime Affairs Procurement of Stationery, Janitorial and General Items. DHARAMB CONSTR"
+    "Ministry of Finance External Paint of Annexe Building at SBP BSC (Bank) Peshawar M/S Mian Engineerin"
    ]
   },
   "punjab_eproc": {
@@ -72,7 +72,7 @@
   },
   "sindh_ppms": {
    "status": "error",
-   "message": "network: ConnectionError",
+   "message": "network: SSLError",
    "fetched": 0,
    "relevant": 0,
    "sample_titles": []
@@ -91,9 +91,9 @@
    "relevant": 0,
    "sample_titles": [
     "Preparation of Master Plan for Gilgit Division, including Review and Updation of the Existing Master",
-    "Construction of DFO Working Plan House Sonikot Gilgit.",
-    "Upgradation of BPS Ghasing into MS",
-    "Upgradation of BHS Harpo to HSS Roundu"
+    "Metaling/re-carpeting of road from Hussaini Jamatkhana to Middle School and construction of water ta",
+    "Construction of water supply/pipe at Hunza (Improvement of water supply at Nasirabad Hunza)",
+    "Improvement of water channel from sugha Lake to Kalasho Kharkoh Lahar District Ghanche."
    ]
   },
   "ajk_ppra": {
@@ -102,10 +102,10 @@
    "fetched": 50,
    "relevant": 1,
    "sample_titles": [
-    "Hiring of Services for Infrastructure Works/ Operation & Maintenance",
-    "Rehabilitation/ Maintenance/ Protection Works of District Haveli 4.8 MW Battar Hydro Power Station",
-    "Rehabilitation/ Maintenance/ Protection Works of District Bagh Hydro Power Stations 3.2 MW Rahra, 3.",
-    "Establishment of Cardiac Catheterization Laboratory (Cath Lab) with SKBZ CMH"
+    "Hiring of Services for Disposal of Solid Waste",
+    "Consultancy Services for AJ&K Policy & Framework for Senior Citizens, Widows and Persons with Disabi",
+    "1600 KW Francis, Turbine Dismantling, Repair & Maintenance, Machining & Balancing, Repair of VCB, Tr",
+    "Repair of Machinery Equipment, Patient's Ration, Procurement of Plant & Machinery, Medical Surgical "
    ]
   },
   "ted": {
@@ -143,10 +143,10 @@
    "fetched": 30,
    "relevant": 0,
    "sample_titles": [
+    "Corrigendum - PROVISIONING OF OPERATIONS & MAINTENANCE (O&M) SUPPORT SERVICES WITH WARRANTIES & EQUI",
     "PROCUREMENT OF IT HARDWARE / IT EQUIPMENT ON TURNKEY BASIS FOR A PROJECT IMPLEMENTED BY PITB (ITOPS-",
     "PROCUREMENT OF FURNITURE & RENOVATION WORK ON A TURNKEY BASIS FOR DATA CENTER PITB (DC-10)",
-    "Corrigendum - PROCUREMENT OF IT EQUIPMENT / IT HARDWARE FOR A PROJECT IMPLEMENTED BY PITB (EGOV-26)",
-    "PROVISIONING OF OPERATIONS & MAINTENANCE (O&M) SUPPORT SERVICES WITH WARRANTIES & EQUIPMENT FOR PITB"
+    "Corrigendum - PROCUREMENT OF IT EQUIPMENT / IT HARDWARE FOR A PROJECT IMPLEMENTED BY PITB (EGOV-26)"
    ]
   },
   "fbr": {
@@ -165,24 +165,34 @@
    "status": "ok",
    "message": "",
    "fetched": 1,
-   "relevant": 1,
+   "relevant": 0,
    "sample_titles": [
-    "Pakistani-founded fintech firm Codebase Technologies secures $5mn financing from UAE's Shorooq"
+    "Pakistani-founded Farmevo raises $4mn from US investor"
    ]
   },
   "moitt": {
-   "status": "error",
-   "message": "network: SSLError",
-   "fetched": 0,
+   "status": "ok",
+   "message": "",
+   "fetched": 23,
    "relevant": 0,
-   "sample_titles": []
+   "sample_titles": [
+    "Invitation for Bids-Provision of Rental Vehicles Services(DEEP)",
+    "Request for Quotation (RFQ)-DEEP",
+    "Request for Quotation (RFQ) Hardwares and Softwares",
+    "Procurement of Hardware Under the Project NAAI"
+   ]
   },
   "navttc": {
-   "status": "experimental",
-   "message": "no records parsed yet; run in discover mode and share the snapshot",
-   "fetched": 0,
-   "relevant": 0,
-   "sample_titles": []
+   "status": "ok",
+   "message": "",
+   "fetched": 98,
+   "relevant": 3,
+   "sample_titles": [
+    "About Vision, mission & mandate",
+    "TVET Sector Ecosystem overview",
+    "Accreditation & Certification Accreditation, Certification & International Collaboration",
+    "Admin & Finance Wing Administration & Finance"
+   ]
   }
  }
 }
