@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-22T15:18+05:00",
+ "run_at": "2026-12-23T15:07+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -16,25 +16,25 @@
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2168,
+   "fetched": 2238,
    "relevant": 17,
    "sample_titles": [
-    "ICE & CONT/IT/26-27/16",
-    "Consolidate Tender Notice No. 18/26 to 57/26",
-    "REQUEST FOR PROPOSAL FOR CONSULTANCY SERVICES ARCHITECTURAL DESIGN WITH SMEP SERVICES AND DETAILED S",
-    "Procurement of Plastic Raw Materials"
+    "01/2027",
+    "Procurement of Sleeves & Spindle Assembly",
+    "Open Tender",
+    "Uplift/ Renovation of Bahria Auditorium Phase –II"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 114,
+   "fetched": 100,
    "relevant": 1,
    "sample_titles": [
-    "Provision of Medicine on Daily Basis",
     "Tender for Hiring of Services of “CHARTERED ACCOUNTANNCY FIRM” FOR Comprehensive Fin...",
     "Hiring Firm for Tax Consultancy Services",
-    "HIRING OF CONSULTANCY SERVICES FOR PREPARATION OF FEASIBILITY STUDY DETAILED ENGINEERING D..."
+    "HIRING OF CONSULTANCY SERVICES FOR PREPARATION OF FEASIBILITY STUDY DETAILED ENGINEERING D...",
+    "Hiring the Consultancy Services For Vetting Of Estimates (SDG Works) & Preparation Of Com..."
    ]
   },
   "epads_kp": {
@@ -47,13 +47,13 @@
   "epms_awards": {
    "status": "ok",
    "message": "",
-   "fetched": 498,
+   "fetched": 496,
    "relevant": 4,
    "sample_titles": [
-    "Sui Northern Gas Pipelines Limited (SNGPL) Lead Acid Batteries & Tyres M/s. Omer Trading Corporation",
-    "Ministry of Maritime Affairs Procurement of Chemicals for 1.2mgd Rod Plant ,Gwadar Port Authority Za",
-    "Ministry of Finance Replacement of Existing Doors with Fire Rated Doors at BPAS / BDS UPS Rooms at S",
-    "Ministry of Finance External Paint of Annexe Building at SBP BSC (Bank) Peshawar M/S Mian Engineerin"
+    "Sui Northern Gas Pipelines Limited (SNGPL) LED/061/26 Laptop 2 in 1 Covariable and Laptop Core Ultra",
+    "Ministry of Commerce Procurement of Furniture for Field Force Karachi Central Zone M/S Mehanti Indus",
+    "Ministry of Commerce Procurement of Furniture for Area Managers Karachi Central Zone M/S Mehanti Ind",
+    "Ministry of Commerce Procurement of AC Split 1.5 Ton for Field Force Karachi Central Zone M/s Sindhu"
    ]
   },
   "punjab_eproc": {
@@ -102,10 +102,10 @@
    "fetched": 50,
    "relevant": 1,
    "sample_titles": [
+    "Procurement of Furniture for Central Library",
+    "Procurement of Sewing Machines & Wheel Chairs",
     "Hiring of Services for Disposal of Solid Waste",
-    "Consultancy Services for AJ&K Policy & Framework for Senior Citizens, Widows and Persons with Disabi",
-    "1600 KW Francis, Turbine Dismantling, Repair & Maintenance, Machining & Balancing, Repair of VCB, Tr",
-    "Repair of Machinery Equipment, Patient's Ration, Procurement of Plant & Machinery, Medical Surgical "
+    "Consultancy Services for AJ&K Policy & Framework for Senior Citizens, Widows and Persons with Disabi"
    ]
   },
   "ted": {
@@ -140,34 +140,35 @@
   "pitb": {
    "status": "ok",
    "message": "",
-   "fetched": 30,
+   "fetched": 29,
    "relevant": 0,
    "sample_titles": [
+    "PROCUREMENT OF REFRESHMENT ITEMS (COFFEE, TEA, ICE TEA) FOR PITB AND ITS VARIOUS PROJECTS UNDER FRAM",
     "Corrigendum - PROVISIONING OF OPERATIONS & MAINTENANCE (O&M) SUPPORT SERVICES WITH WARRANTIES & EQUI",
     "PROCUREMENT OF IT HARDWARE / IT EQUIPMENT ON TURNKEY BASIS FOR A PROJECT IMPLEMENTED BY PITB (ITOPS-",
-    "PROCUREMENT OF FURNITURE & RENOVATION WORK ON A TURNKEY BASIS FOR DATA CENTER PITB (DC-10)",
-    "Corrigendum - PROCUREMENT OF IT EQUIPMENT / IT HARDWARE FOR A PROJECT IMPLEMENTED BY PITB (EGOV-26)"
+    "PROCUREMENT OF FURNITURE & RENOVATION WORK ON A TURNKEY BASIS FOR DATA CENTER PITB (DC-10)"
    ]
   },
   "fbr": {
    "status": "ok",
    "message": "",
-   "fetched": 2197,
+   "fetched": 2198,
    "relevant": 1,
    "sample_titles": [
+    "Invitation for Bids (IFB) - Uplifting / Renovation of the Office Building, office of the Chief Colle",
     "Request for Bids for Procurement of Microsoft Dynamics 365 Customs Relationship Management (CRM) Sys",
     "Standard Bidding Document",
-    "Invitation to Bid/Proposal from Eligible State-Owned Entity:Provision of End-to-End Unique Identific",
-    "Standard Bidding Document"
+    "Invitation to Bid/Proposal from Eligible State-Owned Entity:Provision of End-to-End Unique Identific"
    ]
   },
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 1,
-   "relevant": 0,
+   "fetched": 2,
+   "relevant": 1,
    "sample_titles": [
-    "Pakistani-founded Farmevo raises $4mn from US investor"
+    "This Farm Startup Raises $4M Seed Round for Physical AI From Karachi",
+    "Habib Metropolitan Bank appoints Syed Ather Ahmed as President, CEO after Khurram Shahzad resignatio"
    ]
   },
   "moitt": {
@@ -185,7 +186,7 @@
   "navttc": {
    "status": "ok",
    "message": "",
-   "fetched": 98,
+   "fetched": 99,
    "relevant": 3,
    "sample_titles": [
     "About Vision, mission & mandate",
