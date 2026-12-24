@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-23T15:07+05:00",
+ "run_at": "2026-12-24T15:26+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2238,
+   "fetched": 2340,
    "relevant": 17,
    "sample_titles": [
-    "01/2027",
-    "Procurement of Sleeves & Spindle Assembly",
-    "Open Tender",
-    "Uplift/ Renovation of Bahria Auditorium Phase –II"
+    "Procurement of Foundry & Refractory Store",
+    "Cold Applied Polymeric Tape (Inner & Outer Wrap) and Primer",
+    "Gas Meters Diaphragm Type Cl:250/G-6",
+    "Gas Meters Diaphragm Type CL:400"
    ]
   },
   "epads_federal": {
@@ -31,9 +31,9 @@
    "fetched": 100,
    "relevant": 1,
    "sample_titles": [
-    "Tender for Hiring of Services of “CHARTERED ACCOUNTANNCY FIRM” FOR Comprehensive Fin...",
-    "Hiring Firm for Tax Consultancy Services",
-    "HIRING OF CONSULTANCY SERVICES FOR PREPARATION OF FEASIBILITY STUDY DETAILED ENGINEERING D...",
+    "Hiring the Consultancy Services For Vetting Of Estimates (SDG Works) & Preparation Of Com...",
+    "Hiring the Consultancy Services For Vetting Of Estimates (SDG Works) & Preparation Of Com...",
+    "Hiring the Consultancy Services For Vetting Of Estimates (SDG Works) & Preparation Of Com...",
     "Hiring the Consultancy Services For Vetting Of Estimates (SDG Works) & Preparation Of Com..."
    ]
   },
@@ -47,13 +47,13 @@
   "epms_awards": {
    "status": "ok",
    "message": "",
-   "fetched": 496,
-   "relevant": 4,
+   "fetched": 497,
+   "relevant": 3,
    "sample_titles": [
+    "National Highway and Motorway Police (NHMP) PREQUALIFICATION NOTICE OF FIRMS VENDORS AND WORKSHOP TH",
+    "Sui Northern Gas Pipelines Limited (SNGPL) LED/060/26 Personal Computers All in One Core Ultra 5 or ",
     "Sui Northern Gas Pipelines Limited (SNGPL) LED/061/26 Laptop 2 in 1 Covariable and Laptop Core Ultra",
-    "Ministry of Commerce Procurement of Furniture for Field Force Karachi Central Zone M/S Mehanti Indus",
-    "Ministry of Commerce Procurement of Furniture for Area Managers Karachi Central Zone M/S Mehanti Ind",
-    "Ministry of Commerce Procurement of AC Split 1.5 Ton for Field Force Karachi Central Zone M/s Sindhu"
+    "Ministry of Commerce Procurement of Furniture for Field Force Karachi Central Zone M/S Mehanti Indus"
    ]
   },
   "punjab_eproc": {
@@ -90,10 +90,10 @@
    "fetched": 60,
    "relevant": 0,
    "sample_titles": [
-    "Preparation of Master Plan for Gilgit Division, including Review and Updation of the Existing Master",
-    "Metaling/re-carpeting of road from Hussaini Jamatkhana to Middle School and construction of water ta",
-    "Construction of water supply/pipe at Hunza (Improvement of water supply at Nasirabad Hunza)",
-    "Improvement of water channel from sugha Lake to Kalasho Kharkoh Lahar District Ghanche."
+    "unserviceable material of Mechanical Section",
+    "Supply and Fixing of 2\" dia HDPE Pipe at Shakpura Mohallah Jalalabad Gilgit",
+    "purchase of Plant & Machinery items",
+    "Repair/Maintenance of Govt. Vehicles (General over Hauling of Govt. Vehicle No. GLT-4978 W&P Diamer "
    ]
   },
   "ajk_ppra": {
@@ -102,10 +102,10 @@
    "fetched": 50,
    "relevant": 1,
    "sample_titles": [
-    "Procurement of Furniture for Central Library",
-    "Procurement of Sewing Machines & Wheel Chairs",
-    "Hiring of Services for Disposal of Solid Waste",
-    "Consultancy Services for AJ&K Policy & Framework for Senior Citizens, Widows and Persons with Disabi"
+    "Rehabilitation/ Restoration of Drainage System New City & Small Towns",
+    "Beautification & Development of Parks in Mirpur City AJK",
+    "Procurement of Machinery & Equipment (Telecommunication)",
+    "Hiring of 3rd Party Recruitment Testing Agency (BPS-07 to BPS-15)"
    ]
   },
   "ted": {
@@ -152,23 +152,22 @@
   "fbr": {
    "status": "ok",
    "message": "",
-   "fetched": 2198,
+   "fetched": 2201,
    "relevant": 1,
    "sample_titles": [
-    "Invitation for Bids (IFB) - Uplifting / Renovation of the Office Building, office of the Chief Colle",
-    "Request for Bids for Procurement of Microsoft Dynamics 365 Customs Relationship Management (CRM) Sys",
-    "Standard Bidding Document",
-    "Invitation to Bid/Proposal from Eligible State-Owned Entity:Provision of End-to-End Unique Identific"
+    "Tender Notice for Procurement of Janitorial Services, Cleaning Services in respect of RTO Multan",
+    "INVITATION FOR E-BIDS THROUGH EPADS 2.0 FOR SYSTEM AUDIT (IT AUDIT SERVICES) OF THE TRACKING AND MON",
+    "Download",
+    "Invitation for Bids (IFB) - Uplifting / Renovation of the Office Building, office of the Chief Colle"
    ]
   },
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 2,
-   "relevant": 1,
+   "fetched": 1,
+   "relevant": 0,
    "sample_titles": [
-    "This Farm Startup Raises $4M Seed Round for Physical AI From Karachi",
-    "Habib Metropolitan Bank appoints Syed Ather Ahmed as President, CEO after Khurram Shahzad resignatio"
+    "National Economic Council okays nine projects worth over Rs344bn"
    ]
   },
   "moitt": {
@@ -186,7 +185,7 @@
   "navttc": {
    "status": "ok",
    "message": "",
-   "fetched": 99,
+   "fetched": 98,
    "relevant": 3,
    "sample_titles": [
     "About Vision, mission & mandate",
