@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-24T15:26+05:00",
+ "run_at": "2026-12-25T15:38+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -16,19 +16,19 @@
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2340,
-   "relevant": 17,
+   "fetched": 2250,
+   "relevant": 16,
    "sample_titles": [
-    "Procurement of Foundry & Refractory Store",
-    "Cold Applied Polymeric Tape (Inner & Outer Wrap) and Primer",
-    "Gas Meters Diaphragm Type Cl:250/G-6",
-    "Gas Meters Diaphragm Type CL:400"
+    "Repair/ Maint of Works at Khn Cantt",
+    "Provision of Services for Building Repair and Maintenance at EOBI House (Ex-Awami Markaz), Karachi",
+    "Purchase of Tyres/ Tubes and Flapers of Water Tankers",
+    "PROCUREMENT OF STORE MATERIAL (HOSEPIPE, PETROL ENGINE, PUMPS ETC FOR WATER TANKERS"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 100,
+   "fetched": 101,
    "relevant": 1,
    "sample_titles": [
     "Hiring the Consultancy Services For Vetting Of Estimates (SDG Works) & Preparation Of Com...",
@@ -50,10 +50,10 @@
    "fetched": 497,
    "relevant": 3,
    "sample_titles": [
+    "Ministry of Commerce Installation of House Line - Sui Gas (with Material) at Expo Centre Lahore As p",
     "National Highway and Motorway Police (NHMP) PREQUALIFICATION NOTICE OF FIRMS VENDORS AND WORKSHOP TH",
     "Sui Northern Gas Pipelines Limited (SNGPL) LED/060/26 Personal Computers All in One Core Ultra 5 or ",
-    "Sui Northern Gas Pipelines Limited (SNGPL) LED/061/26 Laptop 2 in 1 Covariable and Laptop Core Ultra",
-    "Ministry of Commerce Procurement of Furniture for Field Force Karachi Central Zone M/S Mehanti Indus"
+    "Sui Northern Gas Pipelines Limited (SNGPL) LED/061/26 Laptop 2 in 1 Covariable and Laptop Core Ultra"
    ]
   },
   "punjab_eproc": {
@@ -100,12 +100,12 @@
    "status": "ok",
    "message": "",
    "fetched": 50,
-   "relevant": 1,
+   "relevant": 0,
    "sample_titles": [
-    "Rehabilitation/ Restoration of Drainage System New City & Small Towns",
-    "Beautification & Development of Parks in Mirpur City AJK",
-    "Procurement of Machinery & Equipment (Telecommunication)",
-    "Hiring of 3rd Party Recruitment Testing Agency (BPS-07 to BPS-15)"
+    "Repair of BHU/ Construction of Boundary Wall at Dawarian, Repair & Maintenance of RHC Janawai Tehsil",
+    "Procurement of IT Hardware/ Allied Material",
+    "Transportation of Flour",
+    "Tender for Works (9)"
    ]
   },
   "ted": {
@@ -140,34 +140,36 @@
   "pitb": {
    "status": "ok",
    "message": "",
-   "fetched": 29,
-   "relevant": 0,
+   "fetched": 30,
+   "relevant": 1,
    "sample_titles": [
+    "Third-Party Comprehensive Security Audit of Data Warehouse Platform",
     "PROCUREMENT OF REFRESHMENT ITEMS (COFFEE, TEA, ICE TEA) FOR PITB AND ITS VARIOUS PROJECTS UNDER FRAM",
     "Corrigendum - PROVISIONING OF OPERATIONS & MAINTENANCE (O&M) SUPPORT SERVICES WITH WARRANTIES & EQUI",
-    "PROCUREMENT OF IT HARDWARE / IT EQUIPMENT ON TURNKEY BASIS FOR A PROJECT IMPLEMENTED BY PITB (ITOPS-",
-    "PROCUREMENT OF FURNITURE & RENOVATION WORK ON A TURNKEY BASIS FOR DATA CENTER PITB (DC-10)"
+    "PROCUREMENT OF IT HARDWARE / IT EQUIPMENT ON TURNKEY BASIS FOR A PROJECT IMPLEMENTED BY PITB (ITOPS-"
    ]
   },
   "fbr": {
    "status": "ok",
    "message": "",
-   "fetched": 2201,
+   "fetched": 2203,
    "relevant": 1,
    "sample_titles": [
     "Tender Notice for Procurement of Janitorial Services, Cleaning Services in respect of RTO Multan",
     "INVITATION FOR E-BIDS THROUGH EPADS 2.0 FOR SYSTEM AUDIT (IT AUDIT SERVICES) OF THE TRACKING AND MON",
     "Download",
-    "Invitation for Bids (IFB) - Uplifting / Renovation of the Office Building, office of the Chief Colle"
+    "Tender Notice for Repair of Office Building & Residential Building – Regional Tax Office, Hyderabad"
    ]
   },
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 1,
+   "fetched": 3,
    "relevant": 0,
    "sample_titles": [
-    "National Economic Council okays nine projects worth over Rs344bn"
+    "13 trading companies likely to bid for Trad­ing Cor­poration of Pakis­tan's international wheat tend",
+    "National Economic Council okays nine projects worth over Rs344bn",
+    "Japan agrees record $10bn in US troop hosting payment"
    ]
   },
   "moitt": {
