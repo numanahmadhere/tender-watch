@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-25T15:38+05:00",
+ "run_at": "2026-12-26T15:04+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -16,19 +16,19 @@
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2250,
-   "relevant": 16,
+   "fetched": 2121,
+   "relevant": 15,
    "sample_titles": [
-    "Repair/ Maint of Works at Khn Cantt",
-    "Provision of Services for Building Repair and Maintenance at EOBI House (Ex-Awami Markaz), Karachi",
-    "Purchase of Tyres/ Tubes and Flapers of Water Tankers",
-    "PROCUREMENT OF STORE MATERIAL (HOSEPIPE, PETROL ENGINE, PUMPS ETC FOR WATER TANKERS"
+    "INVITATION TO TENDER",
+    "RFP-Third Party Validation (TPV) Services for Solar Works of 100 MW Distributed Photovoltaic Solar P",
+    "SUPPLY, INSTALLATION, TESTING & COMMISSIONING OF INVERTER AIR CONDITIONERS AT NATIONAL POLICE ACADEM",
+    "Provision of Assorted Flowers Varieties in Directorate of Environment (East)."
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 101,
+   "fetched": 100,
    "relevant": 1,
    "sample_titles": [
     "Hiring the Consultancy Services For Vetting Of Estimates (SDG Works) & Preparation Of Com...",
@@ -140,13 +140,13 @@
   "pitb": {
    "status": "ok",
    "message": "",
-   "fetched": 30,
+   "fetched": 28,
    "relevant": 1,
    "sample_titles": [
+    "Corrigendum - PROCUREMENT OF IT HARDWARE / IT EQUIPMENT ON TURNKEY BASIS FOR A PROJECT IMPLEMENTED B",
     "Third-Party Comprehensive Security Audit of Data Warehouse Platform",
     "PROCUREMENT OF REFRESHMENT ITEMS (COFFEE, TEA, ICE TEA) FOR PITB AND ITS VARIOUS PROJECTS UNDER FRAM",
-    "Corrigendum - PROVISIONING OF OPERATIONS & MAINTENANCE (O&M) SUPPORT SERVICES WITH WARRANTIES & EQUI",
-    "PROCUREMENT OF IT HARDWARE / IT EQUIPMENT ON TURNKEY BASIS FOR A PROJECT IMPLEMENTED BY PITB (ITOPS-"
+    "Corrigendum - PROVISIONING OF OPERATIONS & MAINTENANCE (O&M) SUPPORT SERVICES WITH WARRANTIES & EQUI"
    ]
   },
   "fbr": {
@@ -164,12 +164,13 @@
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 3,
+   "fetched": 5,
    "relevant": 0,
    "sample_titles": [
-    "13 trading companies likely to bid for Trad­ing Cor­poration of Pakis­tan's international wheat tend",
-    "National Economic Council okays nine projects worth over Rs344bn",
-    "Japan agrees record $10bn in US troop hosting payment"
+    "Over 75% of Pakistan’s Development Projects Face 40-Month Delay",
+    "IAF Officer Denied Bail in Operation Sindoor Disobedience Case",
+    "Over three-quarters of PSDP projects hit by delays, planning ministry tells National Assembly",
+    "13 trading companies likely to bid for Trad­ing Cor­poration of Pakis­tan's international wheat tend"
    ]
   },
   "moitt": {
