@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-26T15:04+05:00",
+ "run_at": "2026-12-27T15:20+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2121,
+   "fetched": 2076,
    "relevant": 15,
    "sample_titles": [
-    "INVITATION TO TENDER",
-    "RFP-Third Party Validation (TPV) Services for Solar Works of 100 MW Distributed Photovoltaic Solar P",
-    "SUPPLY, INSTALLATION, TESTING & COMMISSIONING OF INVERTER AIR CONDITIONERS AT NATIONAL POLICE ACADEM",
-    "Provision of Assorted Flowers Varieties in Directorate of Environment (East)."
+    "PROCUREMENT OF KITCHEN EQUIPMENT (PACKAGE NO. 27) ON DDP BASIS FOR ESTABLISHMENT OF FEDERAL GOVERNME",
+    "PROCUREMENT OF SURGICAL INSTRUMENTS AND HOLLOWARE (PACKAGE NO 15) ON DDP BASIS FOR ESTABLISHMENT OF ",
+    "PROCUREMENT OF PHYSIOTHERAPY EQUIPMENT (PACKAGE NO 24) FOR, ESTABLISHMENT OF FEDERAL GOVERNMENT POLY",
+    "Financial and Technical Proposal for Procurement of VizRT Graphics VizTrio One Box Systems, PTV HQ I"
    ]
   },
   "epads_federal": {
@@ -164,13 +164,12 @@
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 5,
+   "fetched": 3,
    "relevant": 0,
    "sample_titles": [
-    "Over 75% of Pakistan’s Development Projects Face 40-Month Delay",
-    "IAF Officer Denied Bail in Operation Sindoor Disobedience Case",
     "Over three-quarters of PSDP projects hit by delays, planning ministry tells National Assembly",
-    "13 trading companies likely to bid for Trad­ing Cor­poration of Pakis­tan's international wheat tend"
+    "13 trading companies likely to bid for Trad­ing Cor­poration of Pakis­tan's international wheat tend",
+    "National Economic Council okays nine projects worth over Rs344bn"
    ]
   },
   "moitt": {
