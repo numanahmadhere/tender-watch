@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-27T15:20+05:00",
+ "run_at": "2026-12-28T16:36+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -16,25 +16,25 @@
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2076,
+   "fetched": 2062,
    "relevant": 15,
    "sample_titles": [
-    "PROCUREMENT OF KITCHEN EQUIPMENT (PACKAGE NO. 27) ON DDP BASIS FOR ESTABLISHMENT OF FEDERAL GOVERNME",
-    "PROCUREMENT OF SURGICAL INSTRUMENTS AND HOLLOWARE (PACKAGE NO 15) ON DDP BASIS FOR ESTABLISHMENT OF ",
-    "PROCUREMENT OF PHYSIOTHERAPY EQUIPMENT (PACKAGE NO 24) FOR, ESTABLISHMENT OF FEDERAL GOVERNMENT POLY",
-    "Financial and Technical Proposal for Procurement of VizRT Graphics VizTrio One Box Systems, PTV HQ I"
+    "WAPDA TARBELA DAM PRD NO.210",
+    "Directorate of Procurement (Air)",
+    "Disposal of Scrap Material",
+    "Disposal of Scrap Material RSH171 (B)"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 100,
+   "fetched": 101,
    "relevant": 1,
    "sample_titles": [
-    "Hiring the Consultancy Services For Vetting Of Estimates (SDG Works) & Preparation Of Com...",
-    "Hiring the Consultancy Services For Vetting Of Estimates (SDG Works) & Preparation Of Com...",
-    "Hiring the Consultancy Services For Vetting Of Estimates (SDG Works) & Preparation Of Com...",
-    "Hiring the Consultancy Services For Vetting Of Estimates (SDG Works) & Preparation Of Com..."
+    "Hiring of a Legal Advisor Firm (002/15/Proc-2)",
+    "Hiring of a Consulting Firm for independent Review and Evaluation of the Feasibility Study...",
+    "Hiring the Services of Internationally Accredited & Certification Firm for Third Party GAP...",
+    "HIRING OF INDIVIDUAL CONSULTANT FOR CONDUCTING ELECTORAL AND DEMOCRATIC RESEARCH"
    ]
   },
   "epads_kp": {
@@ -48,12 +48,12 @@
    "status": "ok",
    "message": "",
    "fetched": 497,
-   "relevant": 3,
+   "relevant": 4,
    "sample_titles": [
-    "Ministry of Commerce Installation of House Line - Sui Gas (with Material) at Expo Centre Lahore As p",
-    "National Highway and Motorway Police (NHMP) PREQUALIFICATION NOTICE OF FIRMS VENDORS AND WORKSHOP TH",
-    "Sui Northern Gas Pipelines Limited (SNGPL) LED/060/26 Personal Computers All in One Core Ultra 5 or ",
-    "Sui Northern Gas Pipelines Limited (SNGPL) LED/061/26 Laptop 2 in 1 Covariable and Laptop Core Ultra"
+    "Ministry of Interior and Narcotics Control Fixing of Tiles in main hall and Fixing of WPC Wall Panel",
+    "Ministry of Interior and Narcotics Control Fixing of Tiles in main hall and Fixing of WPC Wall Panel",
+    "Ministry of Interior and Narcotics Control Water Storage Tanki with HDPE Supply line and PPC of Exte",
+    "Ministry of Interior and Narcotics Control Enterprise Core Switch, Enterprise Structured Cabling & N"
    ]
   },
   "punjab_eproc": {
@@ -90,10 +90,10 @@
    "fetched": 60,
    "relevant": 0,
    "sample_titles": [
-    "unserviceable material of Mechanical Section",
-    "Supply and Fixing of 2\" dia HDPE Pipe at Shakpura Mohallah Jalalabad Gilgit",
-    "purchase of Plant & Machinery items",
-    "Repair/Maintenance of Govt. Vehicles (General over Hauling of Govt. Vehicle No. GLT-4978 W&P Diamer "
+    "Construction of 05 Nos C-Class Dispensaries at Tangir",
+    "Construction of civil and session courts/residential accommodation of Sub Division Gojal, Hunza (Con",
+    "24/7 security and Cafeteria service at Gilgit Cardiac Hospital Jutial, Gilgit",
+    "Purchase of patient's trollies at Civil hospital Aliabad Hunza."
    ]
   },
   "ajk_ppra": {
@@ -140,13 +140,13 @@
   "pitb": {
    "status": "ok",
    "message": "",
-   "fetched": 28,
+   "fetched": 30,
    "relevant": 1,
    "sample_titles": [
+    "PROCUREMENT OF IT EQUIPMENT / IT HARDWARE FOR A PROJECT IMPLEMENTED BY PITB (EGOV - 27)",
     "Corrigendum - PROCUREMENT OF IT HARDWARE / IT EQUIPMENT ON TURNKEY BASIS FOR A PROJECT IMPLEMENTED B",
     "Third-Party Comprehensive Security Audit of Data Warehouse Platform",
-    "PROCUREMENT OF REFRESHMENT ITEMS (COFFEE, TEA, ICE TEA) FOR PITB AND ITS VARIOUS PROJECTS UNDER FRAM",
-    "Corrigendum - PROVISIONING OF OPERATIONS & MAINTENANCE (O&M) SUPPORT SERVICES WITH WARRANTIES & EQUI"
+    "PROCUREMENT OF REFRESHMENT ITEMS (COFFEE, TEA, ICE TEA) FOR PITB AND ITS VARIOUS PROJECTS UNDER FRAM"
    ]
   },
   "fbr": {
@@ -164,12 +164,11 @@
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 3,
+   "fetched": 2,
    "relevant": 0,
    "sample_titles": [
-    "Over three-quarters of PSDP projects hit by delays, planning ministry tells National Assembly",
-    "13 trading companies likely to bid for Trad­ing Cor­poration of Pakis­tan's international wheat tend",
-    "National Economic Council okays nine projects worth over Rs344bn"
+    "Air University celebrates 14th Convocation; 2,013 graduates conferred degrees, 90 receive medals",
+    "Over three-quarters of PSDP projects hit by delays, planning ministry tells National Assembly"
    ]
   },
   "moitt": {
