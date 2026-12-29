@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-28T16:36+05:00",
+ "run_at": "2026-12-29T16:03+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -16,25 +16,25 @@
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2062,
-   "relevant": 15,
+   "fetched": 2082,
+   "relevant": 13,
    "sample_titles": [
-    "WAPDA TARBELA DAM PRD NO.210",
-    "Directorate of Procurement (Air)",
-    "Disposal of Scrap Material",
-    "Disposal of Scrap Material RSH171 (B)"
+    "Requisition for Adrvertisement",
+    "Procurement of Hardware and Services for LABS Directorate",
+    "PROCUREMENT OF DRILLING TOOLS FOR 105MM & 125MM ALONGWITH ACCESSORIES",
+    "Supply / Installation & Commissioning of Duplex Regulator Panel for Central Medical Gas Station"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 101,
+   "fetched": 100,
    "relevant": 1,
    "sample_titles": [
-    "Hiring of a Legal Advisor Firm (002/15/Proc-2)",
-    "Hiring of a Consulting Firm for independent Review and Evaluation of the Feasibility Study...",
-    "Hiring the Services of Internationally Accredited & Certification Firm for Third Party GAP...",
-    "HIRING OF INDIVIDUAL CONSULTANT FOR CONDUCTING ELECTORAL AND DEMOCRATIC RESEARCH"
+    "MM-53 Hiring of a firm for Independent Technical Vetting of Estimates, Proposals, Designs ...",
+    "Hiring of Chartered Accountant Firm for Financial Reconciliation, Reconstruction of record...",
+    "CONSULTANCY SERVICES FOR INTERIOR DESIGN, SERVICES DESIGN AND SUPERVISION SERVICES FOR OFF...",
+    "Hiring of a Consulting Firm for HR Assessment, Workforce Skills Mapping and Gap Analysis"
    ]
   },
   "epads_kp": {
@@ -48,12 +48,12 @@
    "status": "ok",
    "message": "",
    "fetched": 497,
-   "relevant": 4,
+   "relevant": 5,
    "sample_titles": [
+    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 2x2 & 2X3 DUCT LINE WITH MANHOLES FRO",
+    "COMSATS University Islamabad Tender for Supply of Liquid Helium 99.999% Pure (100liter) for NMR at C",
     "Ministry of Interior and Narcotics Control Fixing of Tiles in main hall and Fixing of WPC Wall Panel",
-    "Ministry of Interior and Narcotics Control Fixing of Tiles in main hall and Fixing of WPC Wall Panel",
-    "Ministry of Interior and Narcotics Control Water Storage Tanki with HDPE Supply line and PPC of Exte",
-    "Ministry of Interior and Narcotics Control Enterprise Core Switch, Enterprise Structured Cabling & N"
+    "Ministry of Interior and Narcotics Control Fixing of Tiles in main hall and Fixing of WPC Wall Panel"
    ]
   },
   "punjab_eproc": {
@@ -90,10 +90,10 @@
    "fetched": 60,
    "relevant": 0,
    "sample_titles": [
-    "Construction of 05 Nos C-Class Dispensaries at Tangir",
-    "Construction of civil and session courts/residential accommodation of Sub Division Gojal, Hunza (Con",
-    "24/7 security and Cafeteria service at Gilgit Cardiac Hospital Jutial, Gilgit",
-    "Purchase of patient's trollies at Civil hospital Aliabad Hunza."
+    "CONVERSION OF EXISTING SUSPENSION BRIDGES AND CANTILEVER TRUSS BRIDGES INTO RCC BRIDGES I/C APPROACH",
+    "Feasibility Study and detail consultancy for const. of RCC Bridge at Old Gultari . (Const. of RCC Br",
+    "Civil Work",
+    "Supply of IT Equipment"
    ]
   },
   "ajk_ppra": {
@@ -138,16 +138,11 @@
    ]
   },
   "pitb": {
-   "status": "ok",
-   "message": "",
-   "fetched": 30,
-   "relevant": 1,
-   "sample_titles": [
-    "PROCUREMENT OF IT EQUIPMENT / IT HARDWARE FOR A PROJECT IMPLEMENTED BY PITB (EGOV - 27)",
-    "Corrigendum - PROCUREMENT OF IT HARDWARE / IT EQUIPMENT ON TURNKEY BASIS FOR A PROJECT IMPLEMENTED B",
-    "Third-Party Comprehensive Security Audit of Data Warehouse Platform",
-    "PROCUREMENT OF REFRESHMENT ITEMS (COFFEE, TEA, ICE TEA) FOR PITB AND ITS VARIOUS PROJECTS UNDER FRAM"
-   ]
+   "status": "error",
+   "message": "network: ConnectTimeout",
+   "fetched": 0,
+   "relevant": 0,
+   "sample_titles": []
   },
   "fbr": {
    "status": "ok",
@@ -164,11 +159,10 @@
   "news": {
    "status": "ok",
    "message": "",
-   "fetched": 2,
+   "fetched": 1,
    "relevant": 0,
    "sample_titles": [
-    "Air University celebrates 14th Convocation; 2,013 graduates conferred degrees, 90 receive medals",
-    "Over three-quarters of PSDP projects hit by delays, planning ministry tells National Assembly"
+    "ECC approves Rs129bn grant to clear power sector circular debt, Rs1.5bn to promote digital learning"
    ]
   },
   "moitt": {
