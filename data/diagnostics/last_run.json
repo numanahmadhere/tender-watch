@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-29T16:03+05:00",
+ "run_at": "2026-12-30T15:48+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2082,
-   "relevant": 13,
+   "fetched": 2148,
+   "relevant": 11,
    "sample_titles": [
-    "Requisition for Adrvertisement",
-    "Procurement of Hardware and Services for LABS Directorate",
-    "PROCUREMENT OF DRILLING TOOLS FOR 105MM & 125MM ALONGWITH ACCESSORIES",
-    "Supply / Installation & Commissioning of Duplex Regulator Panel for Central Medical Gas Station"
+    "Procurement of Design, Supply, Installation, Testing and Commissioning of New 132 kV AIS (Air-Insula",
+    "Open Auction of Government Vehicles",
+    "Procurement of Multistage Vertical Inline Centrifugal Pump",
+    "Procurement of Nozzle, Stopper & Mold Die"
    ]
   },
   "epads_federal": {
@@ -31,10 +31,10 @@
    "fetched": 100,
    "relevant": 1,
    "sample_titles": [
-    "MM-53 Hiring of a firm for Independent Technical Vetting of Estimates, Proposals, Designs ...",
-    "Hiring of Chartered Accountant Firm for Financial Reconciliation, Reconstruction of record...",
+    "Hiring of a Consulting Firm for HR Assessment, Workforce Skills Mapping and Gap Analysis",
     "CONSULTANCY SERVICES FOR INTERIOR DESIGN, SERVICES DESIGN AND SUPERVISION SERVICES FOR OFF...",
-    "Hiring of a Consulting Firm for HR Assessment, Workforce Skills Mapping and Gap Analysis"
+    "SUPPLY OF RAIL DRILLING MACHINES 03 NOS, RAIL CUTTING MACHINES 03 NOS., DRILLING BITS 02 N...",
+    "Rendering of Legal Services"
    ]
   },
   "epads_kp": {
@@ -48,12 +48,12 @@
    "status": "ok",
    "message": "",
    "fetched": 497,
-   "relevant": 5,
+   "relevant": 6,
    "sample_titles": [
-    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 2x2 & 2X3 DUCT LINE WITH MANHOLES FRO",
-    "COMSATS University Islamabad Tender for Supply of Liquid Helium 99.999% Pure (100liter) for NMR at C",
-    "Ministry of Interior and Narcotics Control Fixing of Tiles in main hall and Fixing of WPC Wall Panel",
-    "Ministry of Interior and Narcotics Control Fixing of Tiles in main hall and Fixing of WPC Wall Panel"
+    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 2X2 DUCT LINE WITH MANHOLES FROM MARG",
+    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 4X4 & 2X2 DUCT LINE FOR SHIFTING OF S",
+    "Ministry of Finance TENDER FOR EXISTING DCOUMENT MANAGEMENT SYSTEM (DMS) EASY SOFTWARE SUPPORT & LIC",
+    "Federal Board of Revenue (FBR) Hiring of Third-Party Human Resource Provider - Outsourcing M/s Shams"
    ]
   },
   "punjab_eproc": {
@@ -85,16 +85,11 @@
    "sample_titles": []
   },
   "gb_ppra": {
-   "status": "ok",
-   "message": "",
-   "fetched": 60,
+   "status": "error",
+   "message": "network: ConnectionError",
+   "fetched": 0,
    "relevant": 0,
-   "sample_titles": [
-    "CONVERSION OF EXISTING SUSPENSION BRIDGES AND CANTILEVER TRUSS BRIDGES INTO RCC BRIDGES I/C APPROACH",
-    "Feasibility Study and detail consultancy for const. of RCC Bridge at Old Gultari . (Const. of RCC Br",
-    "Civil Work",
-    "Supply of IT Equipment"
-   ]
+   "sample_titles": []
   },
   "ajk_ppra": {
    "status": "ok",
@@ -102,10 +97,10 @@
    "fetched": 50,
    "relevant": 0,
    "sample_titles": [
-    "Repair of BHU/ Construction of Boundary Wall at Dawarian, Repair & Maintenance of RHC Janawai Tehsil",
-    "Procurement of IT Hardware/ Allied Material",
-    "Transportation of Flour",
-    "Tender for Works (9)"
+    "Procurement of Classroom/Seminar Chairs",
+    "Procurement of Containerized Plants",
+    "Procurement of Plants",
+    "Repair & Renovation of RHC Chitra Topi, BHU Kharral Abbasian, BHU Sohawa Sherif"
    ]
   },
   "ted": {
@@ -138,32 +133,35 @@
    ]
   },
   "pitb": {
-   "status": "error",
-   "message": "network: ConnectTimeout",
-   "fetched": 0,
-   "relevant": 0,
-   "sample_titles": []
+   "status": "ok",
+   "message": "",
+   "fetched": 29,
+   "relevant": 1,
+   "sample_titles": [
+    "PROCUREMENT OF MAINTENANCE MATERIAL OF HVAC SYSTEM FOR ASTP-PITB (ASTP - 02)",
+    "Corrigendum - DESIGN, DEVELOPMENT, SUPPLY, INSTALLATION, INTEGRATION AND COMMISSIONING OF INTERACTIV",
+    "PROCUREMENT OF MISCELLANEOUS TOOLS AND PPE FOR MAKERSPACE PUNJAB PROJECT (EGOV – 29)",
+    "PROCUREMENT OF IT EQUIPMENT / IT HARDWARE FOR A PROJECT IMPLEMENTED BY PITB (EGOV - 27)"
+   ]
   },
   "fbr": {
    "status": "ok",
    "message": "",
-   "fetched": 2203,
+   "fetched": 2204,
    "relevant": 1,
    "sample_titles": [
+    "Tender / Invitation of Firms for Supply of Ration / Mess Items for F.Y 2026-27 at Collectorate of Cu",
     "Tender Notice for Procurement of Janitorial Services, Cleaning Services in respect of RTO Multan",
     "INVITATION FOR E-BIDS THROUGH EPADS 2.0 FOR SYSTEM AUDIT (IT AUDIT SERVICES) OF THE TRACKING AND MON",
-    "Download",
-    "Tender Notice for Repair of Office Building & Residential Building – Regional Tax Office, Hyderabad"
+    "Download"
    ]
   },
   "news": {
-   "status": "ok",
-   "message": "",
-   "fetched": 1,
+   "status": "experimental",
+   "message": "no records parsed yet; run in discover mode and share the snapshot",
+   "fetched": 0,
    "relevant": 0,
-   "sample_titles": [
-    "ECC approves Rs129bn grant to clear power sector circular debt, Rs1.5bn to promote digital learning"
-   ]
+   "sample_titles": []
   },
   "moitt": {
    "status": "ok",
@@ -180,7 +178,7 @@
   "navttc": {
    "status": "ok",
    "message": "",
-   "fetched": 98,
+   "fetched": 100,
    "relevant": 3,
    "sample_titles": [
     "About Vision, mission & mandate",
