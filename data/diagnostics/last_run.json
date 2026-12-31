@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-30T15:48+05:00",
+ "run_at": "2026-12-31T16:00+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -16,25 +16,25 @@
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2148,
-   "relevant": 11,
+   "fetched": 2219,
+   "relevant": 10,
    "sample_titles": [
-    "Procurement of Design, Supply, Installation, Testing and Commissioning of New 132 kV AIS (Air-Insula",
-    "Open Auction of Government Vehicles",
-    "Procurement of Multistage Vertical Inline Centrifugal Pump",
-    "Procurement of Nozzle, Stopper & Mold Die"
+    "WAPDA ATTABAD LAKE PRD NO.218",
+    "Procurement of CBU Containerized 3 MW - 6 MWh BESS",
+    "PROCUREMENT OF ROD NAVAL BRASS ROUND DIA 4.125\"",
+    "PROCUREMENT OF ELECTRODE WELDING LOW HYDROGEN 3.2 MM"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 100,
+   "fetched": 105,
    "relevant": 1,
    "sample_titles": [
-    "Hiring of a Consulting Firm for HR Assessment, Workforce Skills Mapping and Gap Analysis",
-    "CONSULTANCY SERVICES FOR INTERIOR DESIGN, SERVICES DESIGN AND SUPERVISION SERVICES FOR OFF...",
-    "SUPPLY OF RAIL DRILLING MACHINES 03 NOS, RAIL CUTTING MACHINES 03 NOS., DRILLING BITS 02 N...",
-    "Rendering of Legal Services"
+    "Rendering of Legal Services",
+    "FESCO YARD STICK STUDY",
+    "Hiring of Legal Advisor/Consultants",
+    "Hiring of External Auditors for PMDC FY - 2026 - 27"
    ]
   },
   "epads_kp": {
@@ -50,10 +50,10 @@
    "fetched": 497,
    "relevant": 6,
    "sample_titles": [
+    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 2X2 DUCT LINES WITH MANHOLES TO SHIFT",
+    "Islamabad Electric Supply Company (IESCO) TENDER FOR COLLECTION, LOADING/UNLOADING, ERECTION, CONCRE",
     "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 2X2 DUCT LINE WITH MANHOLES FROM MARG",
-    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 4X4 & 2X2 DUCT LINE FOR SHIFTING OF S",
-    "Ministry of Finance TENDER FOR EXISTING DCOUMENT MANAGEMENT SYSTEM (DMS) EASY SOFTWARE SUPPORT & LIC",
-    "Federal Board of Revenue (FBR) Hiring of Third-Party Human Resource Provider - Outsourcing M/s Shams"
+    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 4X4 & 2X2 DUCT LINE FOR SHIFTING OF S"
    ]
   },
   "punjab_eproc": {
@@ -85,11 +85,16 @@
    "sample_titles": []
   },
   "gb_ppra": {
-   "status": "error",
-   "message": "network: ConnectionError",
-   "fetched": 0,
+   "status": "ok",
+   "message": "",
+   "fetched": 60,
    "relevant": 0,
-   "sample_titles": []
+   "sample_titles": [
+    "Minor Repair of Health Institutions--Purchase of Plant and Machinery",
+    "Demolishing & Repair of Old washroom in Chief Secretary House at Gilgit.",
+    "POSTPONEMENT OF TENDERS IN DISIRICT ASTORE BY C&W DEPARTMENT",
+    "Fabrication and fixing of canopies in single-cabin vans Installation, fitting and commissioning of P"
+   ]
   },
   "ajk_ppra": {
    "status": "ok",
@@ -97,10 +102,10 @@
    "fetched": 50,
    "relevant": 0,
    "sample_titles": [
-    "Procurement of Classroom/Seminar Chairs",
-    "Procurement of Containerized Plants",
-    "Procurement of Plants",
-    "Repair & Renovation of RHC Chitra Topi, BHU Kharral Abbasian, BHU Sohawa Sherif"
+    "Repairing & Renovation of Rural Health Care, BHU Serari, BHU Photi (3)",
+    "Repair & Renovation of RHC Hallan Shamali, BHU Degwar (Buildings/ PHE) (2)",
+    "Procurement of IT Equipment",
+    "Tender for Goods (9)"
    ]
   },
   "ted": {
@@ -157,11 +162,14 @@
    ]
   },
   "news": {
-   "status": "experimental",
-   "message": "no records parsed yet; run in discover mode and share the snapshot",
-   "fetched": 0,
+   "status": "ok",
+   "message": "",
+   "fetched": 2,
    "relevant": 0,
-   "sample_titles": []
+   "sample_titles": [
+    "PM grieved over tragic traffic accident in Erzurum, Turkiye",
+    "Wallace and Gromit creator and F1 champion star in UK New Year honours"
+   ]
   },
   "moitt": {
    "status": "ok",
@@ -178,7 +186,7 @@
   "navttc": {
    "status": "ok",
    "message": "",
-   "fetched": 100,
+   "fetched": 101,
    "relevant": 3,
    "sample_titles": [
     "About Vision, mission & mandate",
