@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-31T16:00+05:00",
+ "run_at": "2027-01-01T16:09+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -16,19 +16,19 @@
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2219,
-   "relevant": 10,
+   "fetched": 2127,
+   "relevant": 8,
    "sample_titles": [
-    "WAPDA ATTABAD LAKE PRD NO.218",
-    "Procurement of CBU Containerized 3 MW - 6 MWh BESS",
-    "PROCUREMENT OF ROD NAVAL BRASS ROUND DIA 4.125\"",
-    "PROCUREMENT OF ELECTRODE WELDING LOW HYDROGEN 3.2 MM"
+    "Provision of HVAC at Selected Areas of Academic Block – Infrastructure Development under PSDP projec",
+    "WAPDA TARBELA DAM PRD NO.221",
+    "Open Tender",
+    "PROCUREMENT OF RTV (ROOM TEMPERATURE VULCANIZING) COATING MATERIAL FOR TRANSMISSION LINE (M) DIVISIO"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 105,
+   "fetched": 100,
    "relevant": 1,
    "sample_titles": [
     "Rendering of Legal Services",
@@ -47,13 +47,13 @@
   "epms_awards": {
    "status": "ok",
    "message": "",
-   "fetched": 497,
-   "relevant": 6,
+   "fetched": 500,
+   "relevant": 5,
    "sample_titles": [
-    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 2X2 DUCT LINES WITH MANHOLES TO SHIFT",
-    "Islamabad Electric Supply Company (IESCO) TENDER FOR COLLECTION, LOADING/UNLOADING, ERECTION, CONCRE",
-    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 2X2 DUCT LINE WITH MANHOLES FROM MARG",
-    "Islamabad Electric Supply Company (IESCO) TENDER FOR CONST. OF 4X4 & 2X2 DUCT LINE FOR SHIFTING OF S"
+    "Pakistan Rangers (Punjab) Bulk Purchase of medicine / laboratory kits / items for FY 2026-27 Broadwa",
+    "Pakistan Rangers (Punjab) Bulk Purchase of medicine / laboratory kits / items for FY 2026-27 Ijaz En",
+    "National Bank of Pakistan (NBP) Contract for Operation & Maintenance Services for HVAC Plant and all",
+    "Pakistan Rangers (Punjab) Bulk Purchase of medicine / laboratory kits / items for FY 2026-27 Innovat"
    ]
   },
   "punjab_eproc": {
@@ -65,7 +65,7 @@
   },
   "kppra": {
    "status": "error",
-   "message": "network: ConnectionError",
+   "message": "network: ConnectTimeout",
    "fetched": 0,
    "relevant": 0,
    "sample_titles": []
@@ -90,10 +90,10 @@
    "fetched": 60,
    "relevant": 0,
    "sample_titles": [
+    "Procurement of bio Medical Equipment's against Dev. Scheme \"Provision of Missing Facilities to Regio",
+    "1-S/o Turbo Oil 2- S/o Transformer Oil",
     "Minor Repair of Health Institutions--Purchase of Plant and Machinery",
-    "Demolishing & Repair of Old washroom in Chief Secretary House at Gilgit.",
-    "POSTPONEMENT OF TENDERS IN DISIRICT ASTORE BY C&W DEPARTMENT",
-    "Fabrication and fixing of canopies in single-cabin vans Installation, fitting and commissioning of P"
+    "Demolishing & Repair of Old washroom in Chief Secretary House at Gilgit."
    ]
   },
   "ajk_ppra": {
@@ -102,10 +102,10 @@
    "fetched": 50,
    "relevant": 0,
    "sample_titles": [
+    "Repair & Renovation of Basic Health Unit Khaliqabad, Repair & Renovation of Basic Health Unit Ratta",
+    "Repair & Renovation of Stroke Unit in Kashmir Institute of Cardiology",
     "Repairing & Renovation of Rural Health Care, BHU Serari, BHU Photi (3)",
-    "Repair & Renovation of RHC Hallan Shamali, BHU Degwar (Buildings/ PHE) (2)",
-    "Procurement of IT Equipment",
-    "Tender for Goods (9)"
+    "Repair & Renovation of RHC Hallan Shamali, BHU Degwar (Buildings/ PHE) (2)"
    ]
   },
   "ted": {
@@ -167,8 +167,8 @@
    "fetched": 2,
    "relevant": 0,
    "sample_titles": [
-    "PM grieved over tragic traffic accident in Erzurum, Turkiye",
-    "Wallace and Gromit creator and F1 champion star in UK New Year honours"
+    "Deep snow, bad weather hamper rescue efforts at IIOJK avalanche site",
+    "President Zardari, PM Shehbaz call for national unity, economic progress in 2027"
    ]
   },
   "moitt": {
