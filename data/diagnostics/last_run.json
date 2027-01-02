@@ -1,5 +1,5 @@
 {
- "run_at": "2027-01-01T16:09+05:00",
+ "run_at": "2027-01-02T15:27+05:00",
  "sources": {
   "worldbank": {
    "status": "ok",
@@ -16,19 +16,19 @@
   "epms_tenders": {
    "status": "ok",
    "message": "",
-   "fetched": 2127,
+   "fetched": 2043,
    "relevant": 8,
    "sample_titles": [
-    "Provision of HVAC at Selected Areas of Academic Block – Infrastructure Development under PSDP projec",
-    "WAPDA TARBELA DAM PRD NO.221",
-    "Open Tender",
-    "PROCUREMENT OF RTV (ROOM TEMPERATURE VULCANIZING) COATING MATERIAL FOR TRANSMISSION LINE (M) DIVISIO"
+    "Gen Stores",
+    "Procurement of Tractor Operated Olive Tree Shaker",
+    "Tender Notice of NCF, MTG and Conservancy Items PAF Hospital, Islamabad (Unit-II)",
+    "Procurement"
    ]
   },
   "epads_federal": {
    "status": "ok",
    "message": "",
-   "fetched": 100,
+   "fetched": 102,
    "relevant": 1,
    "sample_titles": [
     "Rendering of Legal Services",
@@ -119,13 +119,11 @@
    ]
   },
   "contracts_finder": {
-   "status": "ok",
-   "message": "",
-   "fetched": 1,
+   "status": "experimental",
+   "message": "no records parsed yet; run in discover mode and share the snapshot",
+   "fetched": 0,
    "relevant": 0,
-   "sample_titles": [
-    "Design and Implementation of a Nationwide Cultural Initiative to Strengthen Connections with Ukraine"
-   ]
+   "sample_titles": []
   },
   "wb_pipeline": {
    "status": "ok",
@@ -167,8 +165,8 @@
    "fetched": 2,
    "relevant": 0,
    "sample_titles": [
-    "Deep snow, bad weather hamper rescue efforts at IIOJK avalanche site",
-    "President Zardari, PM Shehbaz call for national unity, economic progress in 2027"
+    "Pakistan’s startup funding plunges 68% to five-year low in 2026",
+    "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond"
    ]
   },
   "moitt": {
